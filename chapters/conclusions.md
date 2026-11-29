@@ -111,3 +111,5 @@ Ver la sección Student Outcome (<https://github.com/OsoTerra-IoT/OsoTerra---Pro
 **Video de Exposición — AV1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQDVCrvLYWWkT73bHtQrAT8FAbVIPh1q838lp9DUTX9KrDI>
 
 **Video de Exposición — TB1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQCuJlB6UOl2Q7WilSEdSIDMAQamml4g5y2GbhekkEvJ1cc>
+
+**Video de Exposición — TB2:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBC6UW01hgIT4027yuQ9FJjAfrwyFWrO_dSUSUGZQawFII?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c82HpB>

@@ -1416,4 +1416,53 @@ En la simulación el lazo se cierra: los chips del sensor de conductividad y del
 
 Los archivos del circuito (`diagram.json`, `libraries.txt` y los *custom chips* `.chip.json` y `.chip.c`) y el firmware (`sketch.ino` y sus módulos `.h` y `.cpp`) se versionan en `assets/iot-device/wokwi/` del repositorio del informe y se pueden subir a un proyecto nuevo de Wokwi para ejecutar la simulación.
 
+**Prototipo físico**
+
+Para la sustentación, el equipo armó un prototipo de mesa que reproduce una parcela de palta a escala. Usa las mismas piezas del circuito de Wokwi, pero en lugar de la carcasa sellada de campo las deja a la vista sobre un atril, para que se vea cómo se conecta cada una y cómo actúa la contingencia. La Figura 5.115 muestra el montaje con cada pieza numerada.
+
+<div align="center">
+<img src="../assets/iot-device/iot-prototipo-fisico.png" alt="Vista isométrica del prototipo físico de OsoSense: cama de cultivo con plantas y sensores, atril con la electrónica, relé sobre un soporte, portapilas y depósito de agua con la minibomba" width="800">
+<p><em>Figura 5.115. Prototipo físico de OsoSense, con sus piezas numeradas.</em></p>
+</div>
+
+| # | Pieza | Función en el prototipo |
+|---|---|---|
+| 1 | Base de madera | Sostiene todo el montaje y deja a la vista el recorrido de cables y mangueras. |
+| 2 | Tarima | Eleva la cama de cultivo para que el agua del lavado baje por gravedad hacia el pozo de muestreo. |
+| 3 | Cama de cultivo de acrílico con suelo y plantas | Representa la parcela de palta (umbral de 1,1 dS/m en el firmware). Las paredes transparentes dejan ver la humedad y el drenaje. |
+| 4 | Sensor capacitivo de humedad v2.0 | Mide la humedad del suelo (GPIO 35). Se calibró con este sensor montado: lectura cruda de 3 749 en seco y 1 534 en agua. |
+| 5 | Sonda DS18B20 sumergible | Mide la temperatura del suelo (GPIO 4), que el Edge Service usa para compensar la conductividad a 25 °C. |
+| 6 | Pozo de muestreo con la sonda TDS | Vaso enterrado donde se junta el agua del suelo; la sonda del TDS Meter V1.0 mide ahí la conductividad (GPIO 34). |
+| 7 | Atril de madera | Sostiene la electrónica inclinada, a la vista del público. |
+| 8 | Tapa de acrílico | Protege la electrónica sin ocultarla. |
+| 9 | Protoboard de 830 puntos con el LED RGB y el pulsador | Reparte 3,3 V y GND. El LED (GPIO 25, 26 y 27) muestra el nivel con los patrones de la sección 5.1.2 y el pulsador (GPIO 14) toma una lectura en el momento. |
+| 10 | ESP32 DevKit V1 (WROOM-32) | Lee los sensores, decide la contingencia y envía las lecturas al Edge Service por WiFi. |
+| 11 | Módulo TDS Meter V1.0 | Convierte la señal de la sonda TDS en un voltaje de 0 a 2,3 V para la entrada analógica del ESP32. |
+| 12 | Tarjeta de niveles | Leyenda del LED para el público: verde (Normal), ámbar (En vigilancia), rojo (Alto o Muy alto) y cian (lavado en curso). |
+| 13 | Soporte de madera | Separa el relé y la bomba de la electrónica de medición, lejos del agua. |
+| 14 | Módulo relé de un canal | Lo activa el ESP32 desde el GPIO 18, con lógica activa en bajo; enciende la minibomba. |
+| 15 | Portapilas de la bomba | Alimenta la minibomba a través del relé (COM y NO): el ESP32 nunca alimenta la bomba. |
+| 16 | Depósito de agua dulce con la minibomba sumergible | Guarda el agua del lavado; la bomba de 3 a 6 V la impulsa cuando el relé se cierra. |
+| 17 | Manguera del lavado | Lleva el agua del depósito a la cama de cultivo para arrastrar las sales hacia abajo. |
+
+El cable USB del ESP32 va a una laptop, que lo alimenta durante la demostración y muestra el monitor serie con la lectura, el nivel y el estado de la bomba.
+
+**Diferencias con el circuito de Wokwi.** En el prototipo el relé va al GPIO 18 y no al GPIO 13 de la simulación: el módulo del kit es activo en bajo y queda encendido con 3,3 V en IN, así que el firmware deja el pin flotante para soltarlo. La humedad usa la calibración del sensor montado. Ambos cambios se activan con `REAL_BOARD 1` en `src/Config.h` de la Embedded Application (rama `develop`).
+
+**Cómo se carga el firmware.** El repositorio de la Embedded Application (https://github.com/OsoTerra-IoT/OsoTerra---Embedded-Application) tiene dos entornos de PlatformIO para el prototipo:
+
+| Entorno | Comando | Para qué sirve |
+|---|---|---|
+| `board` | `pio run -e board -t upload` | Flujo completo: el ESP32 se conecta a la red WiFi de 2,4 GHz de `src/Secrets.h` y envía cada lectura al Edge Service, que la compensa y la reenvía al RESTful API. Si la red se cae, sigue midiendo y aplicando la contingencia y reintenta la conexión cada 10 s. |
+| `bench` | `pio run -e bench -t upload` | Demostración en mesa, sin red: mide cada 100 ms, lava durante 5 s, espera 30 s a que el agua se mezcle, confirma con 5 lecturas críticas y escribe en cada lectura `Pump: IDLE`, `PUMPING`, `SOAKING`, `LOCKED` o `SATURATED` con el contador de lavados. |
+
+**Guion de la demostración**
+
+1. **Suelo normal.** Con la cama recién regada, el LED destella en verde y el monitor serie muestra la conductividad, la humedad y la temperatura. En la Web App y la Mobile App la parcela aparece en Normal.
+2. **Suelo salino.** Para no salar la tierra en la exposición, la tecla `S` del monitor serie hace que el dispositivo lea una muestra salina de 2,2 dS/m durante dos minutos. Esas lecturas simuladas no se envían al Edge Service, para que no lleguen datos inventados a la plataforma.
+3. **Contingencia.** Con la salinidad en Muy alto, el LED parpadea en cian y el relé enciende la minibomba: el agua del depósito pasa por la manguera a la cama. Cada lavado diluye la muestra (factor 0,78), igual que en el pozo de muestreo real.
+4. **Espera y segundo lavado.** El dispositivo espera a que el agua drene, vuelve a medir y, si sigue en Muy alto, lava otra vez.
+5. **Salida.** Cuando la conductividad baja de Muy alto, la bomba se detiene. Si después de 3 lavados sigue en Muy alto, el dispositivo deja de lavar y pide la visita de una persona; y si la humedad ya supera el 90 %, no lava para no encharcar la planta.
+6. **En la plataforma.** Con el entorno `board`, las lecturas reales llegan al Edge Service y al RESTful API, y la alerta aparece en la Web App y la Mobile App con «Qué hacer» y «Compartir alerta» (sección 6.2.3.6).
+
 Diseño físico en Figma: IoT · Dispositivo (<https://www.figma.com/design/w8ggl2291TtYEPmhJ70zrq/OsoSense-%E2%80%94-Landing-Page-UI-Design?node-id=37-4>).
