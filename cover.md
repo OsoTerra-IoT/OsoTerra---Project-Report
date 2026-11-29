@@ -23,13 +23,13 @@
     <tr><th align="center" style="border: none; padding: 0 8px; text-align: center;">Código</th><th align="left" style="border: none; padding: 0 8px; text-align: left;">Apellidos y Nombres</th></tr>
   </thead>
   <tbody>
-    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202312629</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Barturen Panez, Iker Gabriel</td></tr>
-    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u20211g491</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Encalada Salazar, Alexis</td></tr>
     <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202318049</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Goñe Araccata, Esther Abigail</td></tr>
-    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202312899</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Ortiz Alarcon, Victor Nicolas</td></tr>
     <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202321941</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Salazar Caballero, Alvaro Fabrizzio</td></tr>
+    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u20211g491</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Encalada Salazar, Alexis</td></tr>
+    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202312899</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Ortiz Alarcon, Victor Nicolas</td></tr>
     <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202317362</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Santiago Peña, Andreow Jomark</td></tr>
     <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u20241c134</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Tumi Oliden, Manuel Ignacio</td></tr>
+    <tr><td align="center" style="border: none; padding: 0 8px; text-align: center;">u202312629</td><td align="left" style="border: none; padding: 0 8px; text-align: left;">Barturen Panez, Iker Gabriel</td></tr>
   </tbody>
 </table>
 <p align="center" style="margin: 0;">&nbsp;</p>
