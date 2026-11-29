@@ -50,7 +50,9 @@ En este video se presenta al equipo OsoTerra.
 
 [![Video About-the-Team de OsoTerra](https://img.youtube.com/vi/wvEvLPGDAgk/hqdefault.jpg)](https://youtu.be/wvEvLPGDAgk)
 
-Enlace: <https://youtu.be/wvEvLPGDAgk>
+Enlace en YouTube: <https://youtu.be/wvEvLPGDAgk>
+
+Enlace en Microsoft Stream: <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBAtM8nptF4QZE_3AumCnc7AeYzKyFlMlGeApfPmL65moA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Z1IXde>
 
 Duración: 8:18
 

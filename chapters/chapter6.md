@@ -676,10 +676,10 @@ El Sprint Planning tomó como base el Product Backlog de la sección 3.3, a part
 |---|---|
 | **Sprint Planning Background** | |
 | Date | 2026-10-05 |
-| Time | Por confirmar |
+| Time | 08:00 PM |
 | Location | Reunión virtual en Google Meet |
 | Prepared By | Santiago Peña, Andreow Jomark |
-| Attendees (to planning meeting) | Por confirmar |
+| Attendees (to planning meeting) | Barturen Panez, Iker Gabriel / Encalada Salazar, Alexis / Goñe Araccata, Esther Abigail / Ortiz Alarcon, Victor Nicolas / Salazar Caballero, Alvaro Fabrizzio / Santiago Peña, Andreow Jomark / Tumi Oliden, Manuel Ignacio |
 | Sprint 1 Review Summary | Se publicaron el Landing Page y la Web App en GitHub Pages, con las vistas del productor y del asesor sobre datos de demostración, y el RESTful API expuso los endpoints de los seis bounded contexts en local. El profesor pidió en el TB1 usar el modelo oficial de carátula y enlaces con URL completa en el informe; ambas correcciones se integraron antes de iniciar el sprint. |
 | Sprint 1 Retrospective Summary | La concentración de commits en un integrante por producto aceleró el primer sprint, pero no cumple con que todos participen en cada producto. Se acordó que los colaboradores de la matriz de liderazgo tomen tareas propias en cada repositorio, que todo cambio entre por pull request revisado por otro integrante y que la Web App deje de depender del servicio de demostración. |
 | **Sprint Goal & User Stories** | |
@@ -743,7 +743,7 @@ La figura muestra el tablero al cierre del sprint: las User Stories y Technical 
   <tr><td>—</td><td>Tarea técnica</td><td>T46</td><td>Estados de carga y sesión</td><td>Mostrar carga, servidor no disponible y sesión expirada en la Web App y la Mobile App.</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T47</td><td>Rediseño de la Mobile App</td><td>Aplicar la guía de estilo al arranque, inicio de sesión, inicio, alertas, detalle y perfil.</td><td>6</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T48</td><td>Enlaces del Landing Page</td><td>Llevar los botones de planes e inicio de sesión a la Web App publicada en Vercel.</td><td>1</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
-  <tr><td>—</td><td>Tarea técnica</td><td>T49</td><td>Integrar ramas en develop</td><td>Revisar por pull request e integrar en <code>develop</code> las ramas del Sprint 2 de cada repositorio.</td><td>3</td><td>Barturen Panez, Iker Gabriel</td><td>To-Review</td></tr>
+  <tr><td>—</td><td>Tarea técnica</td><td>T49</td><td>Integrar ramas en develop</td><td>Revisar por pull request e integrar en <code>develop</code> las ramas del Sprint 2 de cada repositorio.</td><td>3</td><td>Barturen Panez, Iker Gabriel</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T50</td><td>Edge Service v1</td><td>Recibir lecturas del dispositivo, validarlas (TS09), compensar la conductividad a 25 °C (TS08), guardarlas en SQLite y sincronizarlas por lotes con el RESTful API, también después de una caída de conexión.</td><td>8</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T51</td><td>Embedded Application v1</td><td>Firmware del ESP32 con ModestIoT: lectura de conductividad, humedad y temperatura, envío al Edge Service y nivel de salinidad en el LED RGB.</td><td>8</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T52</td><td>Pruebas de aceptación con Cucumber</td><td>Automatizar los archivos <code>.feature</code> de TS01, US24 y US31 con Cucumber y Steps en Java.</td><td>4</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
@@ -1090,7 +1090,7 @@ Quedan fuera, a propósito, el cobro con Stripe (un plan de pago queda «pendien
 
 La Embedded Application usa el circuito de la sección 5.6: potenciómetros en GPIO 34 y 35 para la conductividad y la humedad (Wokwi no tiene esos sensores), DS18B20 en GPIO 4, LED RGB en GPIO 25, 26 y 27, botón en GPIO 14 y, como contingencia, un relé en GPIO 13 que enciende una minibomba para lavar el suelo cuando la salinidad sigue en Crítico (dos lecturas seguidas, hasta tres lavados, con espera entre uno y otro y sin lavar un suelo saturado). Sigue el estilo ModestIoT del curso: los sensores avisan al dispositivo con eventos y el dispositivo da órdenes al LED con comandos. Con la conductividad compensada que devuelve el Edge, el LED muestra el nivel con las mismas severidades que las alertas del API: verde por debajo del umbral, ámbar hasta 1,2 veces, naranja hasta 1,5 veces y rojo desde 1,5 veces. Una pulsación corta toma una lectura inmediata y una de tres segundos activa el emparejamiento. Para la placa real, la humedad se calibra con las lecturas del sensor capacitivo en aire seco y en agua (`MOISTURE_RAW_DRY` y `MOISTURE_RAW_WET`), y el Wi-Fi busca en todos los canales para conectarse a cualquier router de 2,4 GHz. El firmware se compila con PlatformIO y se simula con `diagram.json` y `wokwi.toml` del repositorio.
 
-<!-- TODO(equipo): grabar el video de navegación del Sprint 2 (Web App y Mobile App contra el API en Railway) y agregar aquí su enlace de Microsoft Stream. -->
+<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-2.mp4 y agregar aquí: Video de la navegación del Sprint 2: <enlace completo>. -->
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -1229,12 +1229,12 @@ Las capturas muestran la actividad de los repositorios de producto durante el Sp
 
 | Integrante | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
 |---|---|---|---|---|---|---|
-| Barturen Panez, Iker Gabriel (krxxg04) | | | 50 | | | |
-| Encalada Salazar, Alexis (Alexiz248) | | | | | | |
-| Goñe Araccata, Esther Abigail (abigoe02) | | | | | | |
-| Ortiz Alarcon, Victor Nicolas (Nico1234556) | | | | | | |
+| Barturen Panez, Iker Gabriel (krxxg04) | | | | | | |
+| Encalada Salazar, Alexis (Alexiz248) | | 5 | 4 | 5 | | 4 |
+| Goñe Araccata, Esther Abigail (abigoe02) | 6 | | | | | |
+| Ortiz Alarcon, Victor Nicolas (Nico1234556) | | | 15 | | | |
 | Salazar Caballero, Alvaro Fabrizzio (DymianUPC) | | | | | | |
-| Santiago Peña, Andreow Jomark (andrew65411) | 1 | 10 | 28 | 13 | 8 | 11 |
+| Santiago Peña, Andreow Jomark (andrew65411) | 5 | 55 | 9 | 37 | 1 | 5 |
 | Tumi Oliden, Manuel Ignacio (ManuelTumi2224) | | | | | | |
 
 *Número de commits sin contar merges, por repositorio, del 29 de septiembre al 22 de octubre de 2026.*
@@ -1253,10 +1253,10 @@ El Sprint Planning tomó como base el Product Backlog de la sección 3.3, las co
 |---|---|
 | **Sprint Planning Background** | |
 | Date | 2026-11-16 |
-| Time | Por confirmar |
+| Time | 08:00 PM |
 | Location | Reunión virtual en Google Meet |
 | Prepared By | Santiago Peña, Andreow Jomark |
-| Attendees (to planning meeting) | Por confirmar |
+| Attendees (to planning meeting) | Barturen Panez, Iker Gabriel / Encalada Salazar, Alexis / Goñe Araccata, Esther Abigail / Ortiz Alarcon, Victor Nicolas / Salazar Caballero, Alvaro Fabrizzio / Santiago Peña, Andreow Jomark / Tumi Oliden, Manuel Ignacio |
 | Sprint 2 Review Summary | El RESTful API quedó desplegado en Railway con PostgreSQL, y la Web App y la Mobile App trabajan con datos reales: registro de fincas y parcelas, vinculación del sensor, alertas por umbral y acciones correctivas. Se publicaron la primera versión del Edge Service y de la Embedded Application, la Mobile App se distribuyó con Firebase App Distribution y se hicieron seis entrevistas de validación con productores y asesores (sección 6.3). |
 | Sprint 2 Retrospective Summary | Los commits del sprint se concentraron en pocos integrantes y varias ramas se integraron en `develop` sin pull request. En la recta final del sprint más integrantes registraron trabajo propio (pruebas y documentación del contexto IAM, distribución del APK, relé de la minibomba y entrevistas de validación). Se acordó que cada integrante tome al menos una tarea del Sprint 3 en un repositorio, que todo cambio entre por pull request revisado por otro integrante y que las recomendaciones de las entrevistas entren al backlog del sprint. |
 | **Sprint Goal & User Stories** | |
@@ -1303,7 +1303,7 @@ El tablero del sprint está en el mismo tablero público de Trello de los sprint
   <tr><td>US26</td><td>Calibrar dispositivo</td><td>T63</td><td>Lectura más cercana al muestreo</td><td>Sugerir en la Mobile App la lectura del sensor más cercana a la fecha del muestreo de laboratorio.</td><td>2</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>US30</td><td>Registrar resultado de laboratorio</td><td>T64</td><td>Datos del laboratorio</td><td>Registrar el nombre del laboratorio y el valor de ECe del análisis junto a la calibración.</td><td>2</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>US45</td><td>Comparar parcelas</td><td>T65</td><td>Comparación desde el detalle</td><td>Abrir «Comparar parcelas» y «Calibración» desde el detalle de la parcela, con la parcela y su sensor ya elegidos (hallazgo 13 de la sección 6.3.3).</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
-  <tr><td>US45</td><td>Comparar parcelas</td><td>T66</td><td>Comparación con el API</td><td>Comparar la evolución de varias parcelas con el endpoint de comparación de Analytics &amp; Reporting.</td><td>4</td><td>Barturen Panez, Iker Gabriel</td><td>To-do</td></tr>
+  <tr><td>US45</td><td>Comparar parcelas</td><td>T66</td><td>Comparación con el API</td><td>Comparar la evolución de varias parcelas con el endpoint de comparación de Analytics &amp; Reporting.</td><td>4</td><td>Barturen Panez, Iker Gabriel</td><td>Done</td></tr>
   <tr><td>US33</td><td>Consultar acción recomendada</td><td>T67</td><td>Acción recomendada en la Web App</td><td>Mostrar en cada alerta abierta la lectura en dS/m junto al umbral del cultivo y qué hacer según el nivel de salinidad.</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>US33</td><td>Consultar acción recomendada</td><td>T68</td><td>Acción recomendada en la Mobile App</td><td>Mostrar la misma recomendación por nivel en las alertas de la Mobile App.</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
   <tr><td>US34</td><td>Compartir alerta por WhatsApp</td><td>T69</td><td>Compartir en la Web App</td><td>Enlace que abre WhatsApp con el resumen de la alerta y la acción recomendada, sin guardar números de teléfono.</td><td>2</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
@@ -1313,7 +1313,7 @@ El tablero del sprint está en el mismo tablero público de Trello de los sprint
   <tr><td>—</td><td>Tarea técnica</td><td>T73</td><td>Relé de la minibomba</td><td>Llevar el relé de la minibomba de lavado al GPIO 18 del prototipo y agregar el modo de banco por USB.</td><td>3</td><td>Encalada Salazar, Alexis</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T74</td><td>Compilación del APK</td><td>Workflow de GitHub Actions que compila el APK firmado y publica un pre-release.</td><td>3</td><td>Encalada Salazar, Alexis</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T75</td><td>Documentación y pruebas de IAM</td><td>README del RESTful API y documentación y pruebas unitarias de los value objects del contexto IAM.</td><td>4</td><td>Ortiz Alarcon, Victor Nicolas</td><td>Done</td></tr>
-  <tr><td>—</td><td>Tarea técnica</td><td>T76</td><td>Release final</td><td>Crear <code>release/0.4.0</code> en cada repositorio, subir la versión a 0.4.0, integrarla en <code>develop</code> y desplegar las versiones finales.</td><td>4</td><td>Santiago Peña, Andreow Jomark</td><td>In-Process</td></tr>
+  <tr><td>—</td><td>Tarea técnica</td><td>T76</td><td>Release final</td><td>Crear <code>release/0.4.0</code> en cada repositorio, subir la versión a 0.4.0, integrarla en <code>develop</code> y desplegar las versiones finales.</td><td>4</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
 </table>
 
 La suma de Story Points del sprint es 59: US15 (8), US17 (3), US16 (3), US18 (3), US25 (5), US40 (8), US41 (5), US26 (8), US30 (3), US45 (5), US33 (5) y US34 (3). Las tareas técnicas T71 a T76 no suman Story Points: aplican las recomendaciones de la validación y preparan la versión final de los productos.
@@ -1322,10 +1322,14 @@ La suma de Story Points del sprint es 59: US15 (8), US17 (3), US16 (3), US18 (3)
 
 En el Sprint 3 la Web App y la Mobile App completaron la suscripción con planes y límite de parcelas, la calibración con el resultado de laboratorio, la acción recomendada ante cada alerta y el botón para compartirla; la Web App agregó los accesos del asesor desde el detalle de la parcela y los reportes guardados en la plataforma; el RESTful API pasó a controlar el acceso por dueño en todos los endpoints, guardó el factor de calibración en el dispositivo, aplicó el límite de parcelas del plan y documentó el contexto IAM; la Embedded Application llevó el relé de la minibomba al GPIO 18 y agregó el modo de banco por USB; y el Landing Page citó la fuente de sus cifras. Todos los repositorios cerraron el sprint con la rama `release/0.4.0` integrada en `develop`.
 
-La tabla reúne los commits de implementación de cada repositorio entre el 23 de octubre y el 23 de noviembre de 2026, posteriores al corte de la sección 6.2.2.4, sin contar los commits de *merge* ni los de pruebas, que están en la sección 6.2.3.5. La columna *Branch* indica la rama en la que se hizo cada commit antes de integrarse en `develop`.
+La tabla reúne los commits de implementación de cada repositorio entre el 23 de octubre y el 29 de noviembre de 2026, posteriores al corte de la sección 6.2.2.4, sin contar los commits de *merge* ni los de pruebas, que están en la sección 6.2.3.5. La columna *Branch* indica la rama en la que se hizo cada commit antes de integrarse en `develop`.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 |---|---|---|---|---|---|
+| OsoTerra-IoT/OsoTerra---Backend | deploy/render | fc05b22 | fix(subscription): apply the free plan's plot limit without an active plan | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Backend | deploy/render | 17b95b8 | build(deploy): run the API on Lima time | — | 26/11/2026 |
+| OsoTerra-IoT/OsoTerra---Backend | deploy/render | ba75af3 | build(deploy): build the container with JDK 21 | — | 26/11/2026 |
+| OsoTerra-IoT/OsoTerra---Backend | deploy/render | 23d9f34 | build(deploy): add a Dockerfile and a Render Blueprint | — | 26/11/2026 |
 | OsoTerra-IoT/OsoTerra---Backend | release/0.4.0 | 1821054 | chore(release): bump version to 0.4.0 | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Backend | feature/iam-docs-and-tests | fa6e2a7 | docs(iam): document the lifecycle of AdvisoryLink | — | 13/11/2026 |
 | OsoTerra-IoT/OsoTerra---Backend | feature/iam-docs-and-tests | eed03e3 | docs(iam): document the credential and lifecycle methods of UserAccount | — | 13/11/2026 |
@@ -1347,6 +1351,12 @@ La tabla reúne los commits de implementación de cada repositorio entre el 23 d
 | OsoTerra-IoT/OsoTerra---Backend | feature/access-control | bfc7e2d | feat(iam): invite farmers by email and list my advisory links | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Backend | feature/access-control | 933d7ae | fix(security): check farm ownership on every plot endpoint | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Backend | feature/access-control | 904cdc1 | fix(transactions): run every command service in a transaction | — | 24/10/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | feature/plot-comparison-api | 3cfd258 | feat(comparison): compare plot salinity through the analytics API | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | develop | bd8d406 | fix(i18n): fetch each build's own translations | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | develop | c6adba9 | fix(ui): reload a tab left open across a deploy, and speak of one plot in the singular | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | develop | 7ff18f7 | fix(subscription): show the free plan's limit for accounts without a plan | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | develop | c6b3684 | fix(ui): correct the issues found in the end-to-end review | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Web-Application | develop | 7559972 | chore(api): point the Web App at the Backend on Render | — | 26/11/2026 |
 | OsoTerra-IoT/OsoTerra---Web-Application | release/0.4.0 | 30c1787 | chore(release): bump version to 0.4.0 | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Web-Application | feature/reports-api | 0ffb0e2 | feat(reports): keep exported reports in the platform and download their PDF | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Web-Application | feature/plot-shortcuts-and-location | 179501f | feat(advisor): open compare and calibration from the plot detail | — | 23/11/2026 |
@@ -1400,6 +1410,9 @@ La tabla reúne los commits de implementación de cada repositorio entre el 23 d
 | OsoTerra-IoT/OsoTerra---Web-Application | feature/advisory-links | edc6b89 | feat(clients): invite farmers by email and end their supervision | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Web-Application | feature/advisory-links | 200f991 | feat(advisory-links): keep the advisory links of the session in signals | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Web-Application | feature/advisory-links | 4614b2c | feat(fake-api): invite farmers by email and list my advisory links | — | 24/10/2026 |
+| OsoTerra-IoT/OsoTerra---Mobile-Application | develop | 6a80b29 | fix(subscription): apply the free plan's limit without an active plan in demo mode | — | 27/11/2026 |
+| OsoTerra-IoT/OsoTerra---Mobile-Application | apk | 304264c | chore(apk): add the debug APK pointing at the Backend on Render | — | 26/11/2026 |
+| OsoTerra-IoT/OsoTerra---Mobile-Application | develop | 958e73e | chore(api): point the Mobile App at the Backend on Render | — | 26/11/2026 |
 | OsoTerra-IoT/OsoTerra---Mobile-Application | release/0.4.0 | 377ac1b | chore(release): subir la versión a 0.4.0 | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Mobile-Application | feature/sprint-3-mobile | e6a7038 | feat(parcela): llenar las coordenadas con la ubicación del teléfono | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Mobile-Application | feature/sprint-3-mobile | 87ea41a | feat(alertas): mostrar qué hacer y compartir la alerta | — | 23/11/2026 |
@@ -1437,6 +1450,7 @@ La tabla reúne los commits de implementación de cada repositorio entre el 23 d
 | OsoTerra-IoT/OsoTerra---Mobile-Application | feature/correcciones-heuristicas | e70ef4f | fix(tablero): contar solo parcelas en Alto o Muy alto en el titular | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Mobile-Application | feature/correcciones-heuristicas | 661b52e | feat(alertas): unificar severidades y niveles con la guía de estilo | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Mobile-Application | feature/android-7-calibration | 67ea049 | fix(dispositivos): evitar el cierre en Android 7 al abrir la calibración | — | 24/10/2026 |
+| OsoTerra-IoT/OsoTerra---Embedded-Application | feature/board-wifi-edge | e81130c | feat(board): Wi-Fi build for the real prototype with salt simulation | — | 26/11/2026 |
 | OsoTerra-IoT/OsoTerra---Embedded-Application | fix/wokwi-chip-memory | f76de27 | fix(wokwi): rebuild the custom chips so the simulator can load them | The chips built with zig asked for 257 memory pages (16 MB stack) and the Wokwi simulator refuses more than 64, so the simulation did not start. Rebuilt… | 12/11/2026 |
 | OsoTerra-IoT/OsoTerra---Embedded-Application | feature/real-relay-bench | c13b320 | feat(contingency): drive the prototype's relay on GPIO 18 and add a USB bench build | The prototype's 5 V active-low relay stays on with 3.3 V on IN, so FlushPump floats the pin to release it. The relay moves to GPIO 18, where it is wired on… | 12/11/2026 |
 | OsoTerra-IoT/OsoTerra---Embedded-Application | feature/salt-leaching-demo | ea5c3f4 | feat(pump): add the salt leaching pump on a relay and a USB bench mode | When the EC stays at the critical level the device drives a relay on GPIO 18 that runs a mini pump for a limited time and number of cycles, with or without… | 12/11/2026 |
@@ -1446,6 +1460,12 @@ La tabla reúne los commits de implementación de cada repositorio entre el 23 d
 | OsoTerra-IoT/OsoTerra---Embedded-Application | feature/wokwi-battery-wire | 5df4b4f | fix(wokwi): match the battery negative wire color to the real assembly | — | 29/10/2026 |
 | OsoTerra-IoT/OsoTerra---Embedded-Application | feature/wokwi-video-match | 689f54b | fix(wokwi): match the moisture signal wire color to the real assembly | — | 24/10/2026 |
 | OsoTerra-IoT/OsoTerra---Edge-Service | chore/ignore-sqlite-wal | a189795 | chore(gitignore): ignore the SQLite shared-memory and WAL files | — | 15/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | c9cf36c | fix(i18n): bump the language script version to refresh the cache | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | f71c2b2 | fix(faq): correct the offline, installation and battery answers | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | 834905e | fix(plans): use the reference prices and limits from the business model | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | 2342457 | fix(process): match the implementation steps to the report | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | 60cbed8 | fix(capabilities): describe the device, dashboard and advisor as documented | — | 29/11/2026 |
+| OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-report-alignment | 33d3094 | fix(benefits): align alerts, savings and offline backup with the report | — | 29/11/2026 |
 | OsoTerra-IoT/OsoTerra---Landing-Page | feature/landing-sources | caf2e05 | fix(problem): cite the sources of the salinity figures | — | 23/11/2026 |
 | OsoTerra-IoT/OsoTerra---Landing-Page | feature/av2-videos | 8ac3f23 | feat(videos): embed the about-the-product and about-the-team videos | — | 15/11/2026 |
 | OsoTerra-IoT/OsoTerra---Landing-Page | feature/web-app-language | 3f78500 | fix(footer): point help and solution links to their own content | — | 24/10/2026 |
@@ -1454,7 +1474,7 @@ La tabla reúne los commits de implementación de cada repositorio entre el 23 d
 
 #### 6.2.3.5. Testing Suite Evidence for Sprint Review
 
-En el Sprint 3 todas las suites se ejecutan sobre la rama `develop` con la versión 0.4.0. El RESTful API tiene 99 pruebas que pasan con `./mvnw test` (94 de JUnit y 5 escenarios de Cucumber), la Web App 125 en 21 archivos con `ng test`, la Mobile App 53 con `./gradlew testDebugUnitTest` y el Edge Service 39 con `pytest`. La Embedded Application se verifica compilando el firmware con `pio run` para la placa `esp32dev`.
+En el Sprint 3 todas las suites se ejecutan sobre la rama `develop` con la versión 0.4.0. El RESTful API tiene 99 pruebas que pasan con `./mvnw test` (94 de JUnit y 5 escenarios de Cucumber), la Web App 127 en 22 archivos con `ng test`, la Mobile App 53 con `./gradlew testDebugUnitTest` y el Edge Service 39 con `pytest`. La Embedded Application se verifica compilando el firmware con `pio run` para la placa `esp32dev`.
 
 **RESTful API · pruebas nuevas o ampliadas (JUnit 5, Spring MockMvc y PostgreSQL embebido)** — repositorio https://github.com/OsoTerra-IoT/OsoTerra---Backend, rama `develop`.
 
@@ -1473,6 +1493,7 @@ En el Sprint 3 todas las suites se ejecutan sobre la rama `develop` con la versi
 |---|---|---|
 | `alert-guidance.spec.ts` | US33, US34 | La alerta muestra la lectura en dS/m junto al umbral y qué hacer según el nivel; el enlace abre WhatsApp en otra pestaña con el resumen de la alerta y sin número fijo. |
 | `plot-shortcuts.spec.ts` | US45, US26 | El detalle de la parcela lleva a «Comparar parcelas» y a «Calibración» con la parcela y su sensor ya elegidos. |
+| `comparison.spec.ts` | US45 (T66) | La comparación pide al endpoint `/plot-comparisons` de Analytics &amp; Reporting la serie de ECe de las parcelas elegidas y el API rechaza con `400` una comparación de una sola parcela. |
 | `reports.spec.ts` | US40, US41 | El reporte de cada parcela queda guardado en Analytics &amp; Reporting, se lista en la pantalla y su PDF se descarga del API. |
 | `subscription.spec.ts`, `subscription.service.spec.ts` | US15–US18 | Contratar, cambiar y cancelar el plan, y el aviso del límite cuando el API responde `409`. |
 | `advisory-links.spec.ts`, `advisory-link.service.spec.ts` | US13 | El asesor invita por correo, cancela la invitación y el productor acepta o termina la supervisión. |
@@ -1590,7 +1611,35 @@ En un teléfono Android, con una cuenta de productor, la Mobile App inicia sesi�
 <p><em>Figura 6.69. Mobile App en un teléfono Android: preferencias de notificación, catálogo de cultivos con su umbral de ECe y sensor OS-014 con su último reporte y el acceso a «Calibrar».</em></p>
 </div>
 
-<!-- TODO(equipo): agregar aquí las capturas de la Mobile App 0.4.0 en un teléfono: alerta con «Qué hacer» y «Compartir alerta», menú de compartir con WhatsApp y registro de parcela con «Usar mi ubicación». -->
+Las Figuras 6.70 a 6.73 muestran el diseño de las pantallas de la Mobile App 0.4.0 que cubren las User Stories del Sprint 3. Se construyeron a partir del código de la aplicación (textos, colores de la guía de estilo de la sección 5.1 y planes del RESTful API), sin emulador, con datos de ejemplo de una parcela de palta con su sensor OS-014.
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-07-alerta-que-hacer.png" alt="Alerta con Qué hacer y Compartir alerta" width="220">
+<img src="../assets/sprint-3/mobile-s3-08-compartir-whatsapp.png" alt="Menú de compartir de Android con WhatsApp" width="220">
+<img src="../assets/sprint-3/mobile-s3-09-usar-mi-ubicacion.png" alt="Nueva parcela con Usar mi ubicación" width="220">
+<p><em>Figura 6.70. Mobile App: alerta con «Qué hacer» y «Compartir alerta» (US33, US34), menú de compartir de Android con WhatsApp y registro de parcela con «Usar mi ubicación» (T71).</em></p>
+</div>
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-10-suscripcion-limite.png" alt="Mi suscripción con el límite de parcelas alcanzado" width="220">
+<img src="../assets/sprint-3/mobile-s3-11-confirmar-plan.png" alt="Confirmación para cambiar al plan Basic" width="220">
+<img src="../assets/sprint-3/mobile-s3-12-cancelar-solicitud.png" alt="Plan pendiente de pago y cancelación de la solicitud" width="220">
+<p><em>Figura 6.71. Mobile App: suscripción con el límite de parcelas alcanzado (US16, US17), confirmación del cambio de plan (US15) y cancelación de la solicitud pendiente (US18).</em></p>
+</div>
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-13-detalle-tendencia.png" alt="Detalle de parcela con la tendencia de salinidad" width="220">
+<img src="../assets/sprint-3/mobile-s3-14-estado-dispositivos.png" alt="Estado de los dispositivos" width="220">
+<p><em>Figura 6.72. Mobile App: detalle de la parcela con la tendencia de la ECe frente al umbral del cultivo (US29) y estado de los dispositivos con su último reporte y su última calibración (US25).</em></p>
+</div>
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-15-calibrar-laboratorio.png" alt="Calibración con el resultado de laboratorio" width="220">
+<img src="../assets/sprint-3/mobile-s3-16-registrar-accion.png" alt="Registro de la acción ante una alerta" width="220">
+<p><em>Figura 6.73. Mobile App: calibración del sensor con el resultado de laboratorio (US26, US30) y registro de la acción correctiva que resuelve la alerta.</em></p>
+</div>
+
+<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-3.mp4 y agregar aquí: Video de la navegación del Sprint 3: <enlace completo>. -->
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -1609,57 +1658,59 @@ La documentación OpenAPI sigue publicada con el RESTful API, que desde el cierr
 
 Desde el Sprint 3 todos los endpoints de fincas, parcelas, dispositivos, lecturas, alertas, suscripciones y reportes responden `403 Forbidden` cuando el recurso no es del usuario ni de un productor que aceptó su vínculo de asesoría.
 
-La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.70), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.71).
+La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.74), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.75).
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-all-modules.png" alt="Swagger UI del RESTful API en Render con la definición All modules" width="800">
-<p><em>Figura 6.70. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
+<p><em>Figura 6.74. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-analytics-reporting.png" alt="Swagger UI del RESTful API en Render con la definición Analytics and Reporting" width="800">
-<p><em>Figura 6.71. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
+<p><em>Figura 6.75. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
 </div>
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
 El Sprint 3 cierra con la versión 0.4.0 de todos los productos, siguiendo GitFlow:
 
-1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.72).
+1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.76).
 2. **Versión.** El RESTful API (`pom.xml`, commit `1821054`), la Web App (`package.json`, commit `30c1787`) y la Mobile App (`versionName` 0.4.0 y `versionCode` 4, commit `377ac1b`) suben su versión a 0.4.0. El Edge Service, la Embedded Application y el Landing Page no llevan número de versión en su código.
 3. **Verificación.** Antes de integrar se ejecutaron las suites de la sección 6.2.3.5 y se compiló el firmware (15 % de RAM y 86,9 % de flash).
 4. **Integración.** `release/0.4.0` se integró en `develop` con *merge* sin *fast-forward*: RESTful API `7792910`, Web App `e9f7ab9` y Mobile App `58682a0`. En el Edge Service, la Embedded Application y el Landing Page la release coincide con `develop`.
 
 <div align="center">
 <img src="../assets/sprint-3/release-branches-backend.png" alt="Ramas del RESTful API con release/0.4.0 junto a develop" width="800">
-<p><em>Figura 6.72. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
+<p><em>Figura 6.76. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
 </div>
 
-5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.73); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.74).
-6. **Aplicaciones conectadas a Render.** La Web App (`7559972`) y la Mobile App (`958e73e`) cambiaron la URL del API a https://ososense-backend.onrender.com/api/v1.
+5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.77); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.78).
+6. **Aplicaciones conectadas a Render.** La Web App (`7559972`) y la Mobile App (`958e73e`) cambiaron la URL del API a https://ososense-backend.onrender.com/api/v1. El APK de la Mobile App que apunta a Render se publicó en la rama `apk` del repositorio (`304264c`).
+7. **Cierre de ramas.** Con todo integrado en `develop`, el 29/11/2026 se eliminaron de los siete repositorios las ramas ya fusionadas (`feature/*`, `fix/*`, `chore/*`, `ci/*`, `deploy/*` y `release/0.4.0`). Quedan `main`, `develop`, la rama `apk` de la Mobile App y las `release/0.3.0` de la Web App y la Mobile App, que tienen commits propios del AV2.
 
 | Producto | Plataforma | Commit | Fecha | Estado |
 |---|---|---|---|---|
 | RESTful API | Render (`ososense-backend`) | `fc05b22` | 27/11/2026 | Activo: versión 0.4.0 en https://ososense-backend.onrender.com |
 | Web App | Vercel (Production) | `bd8d406` | 27/11/2026 | Activo: versión 0.4.0 conectada al API en Render |
 | Web App | GitHub Pages | `bd8d406` | 27/11/2026 | Activo: versión 0.4.0 conectada al API en Render |
-| Landing Page | GitHub Pages | `a6decb3` | 23/11/2026 | Activo: fuentes de las cifras |
+| Landing Page | GitHub Pages | `535a777` | 29/11/2026 | Activo: fuentes de las cifras y contenido alineado con el informe (beneficios, capacidades, proceso, planes y preguntas frecuentes) |
+| Mobile App | GitHub (rama `apk`, archivo `ososense-app-movil.apk`) | `304264c` | 26/11/2026 | Activo: APK de la versión 0.4.0 conectado al API en Render |
 
-*Despliegues de la Web App y del Landing Page registrados en la pestaña Deployments de cada repositorio, consultados con la API de GitHub el 29/11/2026. Despliegue del RESTful API según la consola de Render (Figuras 6.73 y 6.74); la fecha es la del commit desplegado. La documentación del API desplegado se muestra en las Figuras 6.70 y 6.71.*
+*Despliegues de la Web App y del Landing Page registrados en la pestaña Deployments de cada repositorio, consultados con la API de GitHub el 29/11/2026. Despliegue del RESTful API según la consola de Render (Figuras 6.77 y 6.78); la fecha es la del commit desplegado. La documentación del API desplegado se muestra en las Figuras 6.74 y 6.75.*
 
 <div align="center">
 <img src="../assets/sprint-3/render-services.png" alt="Servicios de OsoSense en la consola de Render" width="800">
-<p><em>Figura 6.73. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
+<p><em>Figura 6.77. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/render-deploys.png" alt="Despliegues del servicio ososense-backend en Render" width="800">
-<p><em>Figura 6.74. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
+<p><em>Figura 6.78. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-vercel.png" alt="Web App 0.4.0 publicada en Vercel" width="800">
-<p><em>Figura 6.75. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
+<p><em>Figura 6.79. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
 </div>
 
 El Edge Service y la Embedded Application siguen sin desplegarse en la nube: el Edge Service corre en el gateway de la parcela y la Embedded Application se carga en el ESP32, ambos desde la rama `develop` de su repositorio.
@@ -1670,17 +1721,17 @@ Las capturas muestran los commits de `develop` en los repositorios de producto c
 
 <div align="center">
 <img src="../assets/sprint-3/commits-backend.png" alt="Commits del RESTful API en develop" width="800">
-<p><em>Figura 6.76. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
+<p><em>Figura 6.80. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-webapp.png" alt="Commits de la Web App en develop" width="800">
-<p><em>Figura 6.77. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
+<p><em>Figura 6.81. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-mobile.png" alt="Commits de la Mobile App en develop" width="800">
-<p><em>Figura 6.78. Commits de la Mobile App en <code>develop</code>.</em></p>
+<p><em>Figura 6.82. Commits de la Mobile App en <code>develop</code>.</em></p>
 </div>
 
 | Integrante | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
@@ -1693,9 +1744,9 @@ Las capturas muestran los commits de `develop` en los repositorios de producto c
 | Santiago Peña, Andreow Jomark (andrew65411) | 5 | 54 | 9 | 37 | 1 | 5 |
 | Tumi Oliden, Manuel Ignacio (ManuelTumi2224) | | | | | | |
 
-*Número de commits sin contar merges, por repositorio, del 23 de octubre al 23 de noviembre de 2026.*
+*Número de commits sin contar merges, por repositorio, del 23 de octubre al 29 de noviembre de 2026.*
 
-**Interpretación del equipo.** En el Sprint 3 más integrantes registraron trabajo propio en los productos: Victor documentó y probó el contexto IAM del RESTful API y lo integró por pull request (#4), y Alexis llevó el relé de la minibomba al GPIO 18, agregó el modo de banco y creó el workflow que compila el APK. Aun así, la mayor parte de los commits de la Web App y la Mobile App sigue concentrada en un integrante, y Iker, Abigail, Alvaro y Manuel aportaron en el informe, las entrevistas de validación y los videos, pero no en los repositorios de producto en este periodo. La lección para el cierre del proyecto es repartir desde el Sprint Planning tareas pequeñas de código por integrante y revisarlas por pull request, para que la colaboración se refleje en cada repositorio.
+**Interpretación del equipo.** En el Sprint 3 más integrantes registraron trabajo propio en los productos: Victor documentó y probó el contexto IAM del RESTful API y lo integró por pull request (#4), Alexis llevó el relé de la minibomba al GPIO 18, creó el workflow que compila el APK, desplegó el RESTful API en Render y corrigió la Web App y la Mobile App tras la revisión de punta a punta, y Abigail alineó el contenido del Landing Page con el informe. Aun así, la mayor parte de los commits de la Web App y la Mobile App sigue concentrada en un integrante, e Iker, Alvaro y Manuel aportaron en el informe, las entrevistas de validación y los videos, pero no en los repositorios de producto en este periodo. La lección para el cierre del proyecto es repartir desde el Sprint Planning tareas pequeñas de código por integrante y revisarlas por pull request, para que la colaboración se refleje en cada repositorio.
 
 ## 6.3. Validation Interviews
 
@@ -1868,7 +1919,7 @@ En la tarea P-T1 el titular del inicio del productor dice «2 de tus 2 parcelas 
 
 <div align="center">
 <img src="../assets/validation/heuristica-1.png" alt="Inicio del productor con el titular de dos parcelas que necesitan atención y el Lote Palta en nivel normal" width="700">
-<p><em>Figura 6.79. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
+<p><em>Figura 6.83. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
 </div>
 
 **Recomendación:**
@@ -1885,7 +1936,7 @@ Con la Web App conectada al RESTful API y con cuentas reales, «Mis clientes» (
 
 <div align="center">
 <img src="../assets/validation/heuristica-2.png" alt="Etiqueta Datos de demostración en Mis clientes, términos y condiciones de prototipo y nota del reporte" width="700">
-<p><em>Figura 6.80. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
+<p><em>Figura 6.84. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
 </div>
 
 **Recomendación:**
@@ -1902,7 +1953,7 @@ Los dos segmentos son productores y asesores de la costa norte del Perú, pero e
 
 <div align="center">
 <img src="../assets/validation/heuristica-3.png" alt="Encabezado del Landing Page en inglés con el selector EN ES y el inicio de la Web App en inglés" width="700">
-<p><em>Figura 6.81. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
+<p><em>Figura 6.85. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
 </div>
 
 **Recomendación:**
@@ -1919,7 +1970,7 @@ La Web App clasifica las alertas como «Crítica», «Advertencia» y «Vigilanc
 
 <div align="center">
 <img src="../assets/validation/heuristica-4.png" alt="Alerta Alta y preferencias Media Alta Crítica en la Mobile App frente a las tarjetas Crítica Advertencia Vigilancia de la Web App" width="700">
-<p><em>Figura 6.82. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
+<p><em>Figura 6.86. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
 </div>
 
 **Recomendación:**
@@ -1936,7 +1987,7 @@ En la tarea P-T2, «Agregar parcela» pide «Latitud (-90 a 90)» y «Longitud (
 
 <div align="center">
 <img src="../assets/validation/heuristica-5.png" alt="Formulario Agregar parcela con latitud y longitud en cero y cultivo Cebada elegido por defecto" width="700">
-<p><em>Figura 6.83. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
+<p><em>Figura 6.87. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
 </div>
 
 **Recomendación:**
@@ -1953,7 +2004,7 @@ La salinidad aparece con tres siglas distintas: «CEe 4.0 dS/m» en el Landing P
 
 <div align="center">
 <img src="../assets/validation/heuristica-6.png" alt="Etiqueta CEe 4.0 dS/m del Landing Page, formulario de calibración con ECe de laboratorio y texto CE del inicio" width="700">
-<p><em>Figura 6.84. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
+<p><em>Figura 6.88. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
 </div>
 
 **Recomendación:**
@@ -1970,7 +2021,7 @@ En el Landing Page, «Contact» del menú y «Support» del pie de página lleva
 
 <div align="center">
 <img src="../assets/validation/heuristica-7.png" alt="Pie de página del Landing Page con los enlaces Contact, Installation guides y Support" width="700">
-<p><em>Figura 6.85. Problema 7: pie de página del Landing Page.</em></p>
+<p><em>Figura 6.89. Problema 7: pie de página del Landing Page.</em></p>
 </div>
 
 **Recomendación:**
@@ -1987,7 +2038,7 @@ Con la Web App en un ancho de 390 px (tarea P-T3 desde el navegador del celular)
 
 <div align="center">
 <img src="../assets/validation/heuristica-8.png" alt="Tabla de alertas de la Web App en un ancho de 390 px con las columnas de acciones fuera de la pantalla" width="390">
-<p><em>Figura 6.86. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
+<p><em>Figura 6.90. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
 </div>
 
 **Recomendación:**
@@ -2004,7 +2055,7 @@ En el detalle de parcela de la Mobile App (tareas P-T5 y A-T6), «Conductividad 
 
 <div align="center">
 <img src="../assets/validation/heuristica-9.png" alt="Gráfico Conductividad en el tiempo de la Mobile App sin valores en los ejes" width="540">
-<p><em>Figura 6.87. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
+<p><em>Figura 6.91. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
 </div>
 
 **Recomendación:**
@@ -2051,8 +2102,8 @@ En las preguntas de cierre, los participantes de las entrevistas 1, 3 y 5 le die
 
 En este video se presenta OsoSense y sus productos.
 
-[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/ot4PL7q7SNo/hqdefault.jpg)](https://youtu.be/ot4PL7q7SNo)
+[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/ot4PL7q7SNo/hqdefault.jpg)](https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC)
 
-Enlace: <https://youtu.be/ot4PL7q7SNo>
+Enlace: <https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC>
 
 Duración: 0:51
