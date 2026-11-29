@@ -1090,7 +1090,7 @@ Quedan fuera, a propósito, el cobro con Stripe (un plan de pago queda «pendien
 
 La Embedded Application usa el circuito de la sección 5.6: potenciómetros en GPIO 34 y 35 para la conductividad y la humedad (Wokwi no tiene esos sensores), DS18B20 en GPIO 4, LED RGB en GPIO 25, 26 y 27, botón en GPIO 14 y, como contingencia, un relé en GPIO 13 que enciende una minibomba para lavar el suelo cuando la salinidad sigue en Crítico (dos lecturas seguidas, hasta tres lavados, con espera entre uno y otro y sin lavar un suelo saturado). Sigue el estilo ModestIoT del curso: los sensores avisan al dispositivo con eventos y el dispositivo da órdenes al LED con comandos. Con la conductividad compensada que devuelve el Edge, el LED muestra el nivel con las mismas severidades que las alertas del API: verde por debajo del umbral, ámbar hasta 1,2 veces, naranja hasta 1,5 veces y rojo desde 1,5 veces. Una pulsación corta toma una lectura inmediata y una de tres segundos activa el emparejamiento. Para la placa real, la humedad se calibra con las lecturas del sensor capacitivo en aire seco y en agua (`MOISTURE_RAW_DRY` y `MOISTURE_RAW_WET`), y el Wi-Fi busca en todos los canales para conectarse a cualquier router de 2,4 GHz. El firmware se compila con PlatformIO y se simula con `diagram.json` y `wokwi.toml` del repositorio.
 
-<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-2.mp4 y agregar aquí: Video de la navegación del Sprint 2: <enlace completo>. -->
+Video de la navegación del Sprint 2 (Web App y Mobile App): <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317362_upc_edu_pe/IQCjmT_XW8_3TJ8n2KqQJEs2AUHbcxg72bLeOYeLJPoGnIM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9le3YR>
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -1639,7 +1639,7 @@ Las Figuras 6.70 a 6.73 muestran el diseño de las pantallas de la Mobile App 0.
 <p><em>Figura 6.73. Mobile App: calibración del sensor con el resultado de laboratorio (US26, US30) y registro de la acción correctiva que resuelve la alerta.</em></p>
 </div>
 
-<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-3.mp4 y agregar aquí: Video de la navegación del Sprint 3: <enlace completo>. -->
+Video de la navegación del Sprint 3 (Web App y Mobile App 0.4.0): <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317362_upc_edu_pe/IQB_FRT6vWu9TrvB8KY5omtwATwSNQHWnlaTCD7RESxtEo4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q7U2at>
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
