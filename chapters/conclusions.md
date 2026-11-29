@@ -106,10 +106,28 @@ Ver la sección Student Outcome (<https://github.com/OsoTerra-IoT/OsoTerra---Pro
 
 **Final Project Participant Performance Report — TB1:** <https://docs.google.com/document/d/1j7n73BWaJEBUy44Y54L45U56YjGOs2wfVQAaF9Tb4f4/edit>
 
+**Final Project Participant Performance Report — AV2:** <https://github.com/OsoTerra-IoT/OsoTerra---Project-Report/blob/develop/assets/anexos/upc-pre-202620-1asi0572-8735-osoterra-performance-av2.pdf>
+
+<div align="center">
+<img src="../assets/anexos/performance-av2-p1.png" alt="Participant Performance Report del AV2, página 1" width="250">
+<img src="../assets/anexos/performance-av2-p2.png" alt="Participant Performance Report del AV2, página 2" width="250">
+<p><em>Participant Performance Report del AV2 elaborado por el Team Leader (Encalada Salazar, Alexis): siete integrantes con calificación 20.</em></p>
+</div>
+
+**Final Project Participant Performance Report — TB2:** <https://github.com/OsoTerra-IoT/OsoTerra---Project-Report/blob/develop/assets/anexos/upc-pre-202620-1asi0572-8735-osoterra-performance-tb2.pdf>
+
+<div align="center">
+<img src="../assets/anexos/performance-tb2-p1.png" alt="Participant Performance Report del TB2, página 1" width="250">
+<img src="../assets/anexos/performance-tb2-p2.png" alt="Participant Performance Report del TB2, página 2" width="250">
+<p><em>Participant Performance Report del TB2 elaborado por el Team Leader (Encalada Salazar, Alexis): siete integrantes con calificación 20.</em></p>
+</div>
+
 ### Anexo C. Videos de Exposiciones
 
 **Video de Exposición — AV1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQDVCrvLYWWkT73bHtQrAT8FAbVIPh1q838lp9DUTX9KrDI>
 
 **Video de Exposición — TB1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQCuJlB6UOl2Q7WilSEdSIDMAQamml4g5y2GbhekkEvJ1cc>
+
+**Video de Exposición — AV2:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBgUlMowAe6QKOhdhgHneKAAdRrpzMrz7_vnubt5LjbWgk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OrFEYh>
 
 **Video de Exposición — TB2:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBC6UW01hgIT4027yuQ9FJjAfrwyFWrO_dSUSUGZQawFII?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c82HpB>
