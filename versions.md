@@ -156,6 +156,7 @@
 | 0.0.150 | 23/11/2026 | Andreow Jomark Santiago Peña | Conclusiones con el contraste de Problem Statement, assumptions e Hypothesis Statements frente a la validación y el roadmap; Bibliografía con los marcos de trabajo citados; Student Outcome y Project Report Collaboration Insights del TB2. |
 | 0.0.151 | 29/11/2026 | Iker Gabriel Barturen Panez | Student Outcome: acciones del TB2 de Barturen Panez, Salazar Caballero, Goñe Araccata y Tumi Oliden en los dos criterios. Video About-the-Team trasladado de la sección 6.5 a Conclusiones, como lo ordena el enunciado, con su duración; duración del Video About-the-Product en la sección 6.4; índice de contenidos actualizado. |
 | 0.0.152 | 29/11/2026 | Iker Gabriel Barturen Panez | Capítulo VI: despliegue del RESTful API 0.4.0 en Render en las secciones 6.1.4 y 6.2.3.8 (Dockerfile, Render Blueprint, pull request #5 del Backend y Web App y Mobile App conectadas a Render) y captura de Swagger UI con la definición Analytics and Reporting en la sección 6.2.3.7 (Figura 6.63, con renumeración de las figuras siguientes). |
+| 0.0.153 | 29/11/2026 | Iker Gabriel Barturen Panez | Capítulo VI: captura de Swagger UI en Render con la definición All modules en la sección 6.2.3.7 (Figura 6.63), y servicios y despliegues de Render en la sección 6.2.3.8 (Figuras 6.66 y 6.67), con el commit en vivo `fc05b22`; figuras siguientes renumeradas. |
 
 <div style="page-break-before: always; break-before: page;"></div>
 
