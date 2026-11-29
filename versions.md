@@ -158,6 +158,7 @@
 | 0.0.152 | 29/11/2026 | Iker Gabriel Barturen Panez | Capítulo VI: despliegue del RESTful API 0.4.0 en Render en las secciones 6.1.4 y 6.2.3.8 (Dockerfile, Render Blueprint, pull request #5 del Backend y Web App y Mobile App conectadas a Render) y captura de Swagger UI con la definición Analytics and Reporting en la sección 6.2.3.7 (Figura 6.63, con renumeración de las figuras siguientes). |
 | 0.0.153 | 29/11/2026 | Iker Gabriel Barturen Panez | Capítulo VI: captura de Swagger UI en Render con la definición All modules en la sección 6.2.3.7 (Figura 6.63), y servicios y despliegues de Render en la sección 6.2.3.8 (Figuras 6.66 y 6.67), con el commit en vivo `fc05b22`; figuras siguientes renumeradas. |
 | 0.0.154 | 29/11/2026 | Iker Gabriel Barturen Panez | Capítulo VI, sección 6.2.3.6: capturas de la Mobile App en un teléfono Android (inicio de sesión, inicio, perfil, preferencias de notificación, catálogo de cultivos y dispositivos) en las Figuras 6.63 y 6.64; figuras siguientes renumeradas. |
+| 0.0.155 | 29/11/2026 | Esther Abigail Goñe Araccata | Capítulo VI, sección 6.2.3.6: capturas del ajuste de contenido del Landing Page (beneficios, capacidades, proceso de implementación, planes y preguntas frecuentes) en las Figuras 6.63 a 6.67, con renumeración de las figuras siguientes y de sus referencias en la sección 6.2.3.8. Capítulo V: descripción del plan Piloto en la tabla de navegación del Landing Page. |
 
 <div style="page-break-before: always; break-before: page;"></div>
 
