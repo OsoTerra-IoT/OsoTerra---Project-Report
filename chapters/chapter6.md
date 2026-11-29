@@ -1090,7 +1090,7 @@ Quedan fuera, a propósito, el cobro con Stripe (un plan de pago queda «pendien
 
 La Embedded Application usa el circuito de la sección 5.6: potenciómetros en GPIO 34 y 35 para la conductividad y la humedad (Wokwi no tiene esos sensores), DS18B20 en GPIO 4, LED RGB en GPIO 25, 26 y 27, botón en GPIO 14 y, como contingencia, un relé en GPIO 13 que enciende una minibomba para lavar el suelo cuando la salinidad sigue en Crítico (dos lecturas seguidas, hasta tres lavados, con espera entre uno y otro y sin lavar un suelo saturado). Sigue el estilo ModestIoT del curso: los sensores avisan al dispositivo con eventos y el dispositivo da órdenes al LED con comandos. Con la conductividad compensada que devuelve el Edge, el LED muestra el nivel con las mismas severidades que las alertas del API: verde por debajo del umbral, ámbar hasta 1,2 veces, naranja hasta 1,5 veces y rojo desde 1,5 veces. Una pulsación corta toma una lectura inmediata y una de tres segundos activa el emparejamiento. Para la placa real, la humedad se calibra con las lecturas del sensor capacitivo en aire seco y en agua (`MOISTURE_RAW_DRY` y `MOISTURE_RAW_WET`), y el Wi-Fi busca en todos los canales para conectarse a cualquier router de 2,4 GHz. El firmware se compila con PlatformIO y se simula con `diagram.json` y `wokwi.toml` del repositorio.
 
-<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-2.mp4 y agregar aquí: Video de la navegación del Sprint 2: <enlace completo>. -->
+Video de la navegación del Sprint 2 (Web App y Mobile App): <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317362_upc_edu_pe/IQCjmT_XW8_3TJ8n2KqQJEs2AUHbcxg72bLeOYeLJPoGnIM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9le3YR>
 
 #### 6.2.2.7. Services Documentation Evidence for Sprint Review
 
@@ -1262,7 +1262,7 @@ El Sprint Planning tomó como base el Product Backlog de la sección 3.3, las co
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | *Our focus is on* que productores y asesores técnicos completen el ciclo de OsoSense: contratar y administrar su plan, calibrar el sensor con un análisis de laboratorio, entender qué hacer ante una alerta y compartirla, y entregar reportes y comparaciones de parcelas. *We believe it delivers* a los productores una guía clara para actuar ante la salinidad sin dominar los términos técnicos, a los asesores las herramientas para respaldar sus recomendaciones con datos y al negocio el modelo de suscripción en funcionamiento. *This will be confirmed when* un productor contrata un plan, recibe una alerta con la acción recomendada y la comparte por WhatsApp, y un asesor calibra el sensor con un resultado de laboratorio y exporta en PDF el reporte de la parcela, todo en las versiones finales desplegadas de la Web App y la Mobile App. |
 | Sprint 3 Velocity | 60 Story Points |
-| Sum of Story Points | 59 Story Points |
+| Sum of Story Points | 95 Story Points (59 del compromiso inicial y 36 de las historias incorporadas al cierre del sprint) |
 
 #### 6.2.3.2. Aspect Leaders and Collaborators
 
@@ -1282,9 +1282,14 @@ L: líder del aspecto. C: colaborador.
 
 #### 6.2.3.3. Sprint Backlog 3
 
-El objetivo del Sprint 3 es completar el ciclo de uso de OsoSense con las User Stories pendientes del Product Backlog (sección 3.3) y las mejoras de la validación. Se tomaron, en el orden del Product Backlog, las User Stories de suscripción (US15, US17, US16 y US18), estado del dispositivo (US25), reportes (US40 y US41), calibración (US26 y US30) y comparación de parcelas (US45), y se adelantaron US33 y US34 porque las entrevistas de validación mostraron que el productor necesita saber qué hacer ante una alerta y coordinarla con su familia o su asesor (sección 6.3.3). Quedan en el Product Backlog US14, US29, US32, US42, US44 y TS05, además de TS07 a TS10, cuya primera versión se entregó en el Sprint 2 con las tareas T50 y T51.
+El objetivo del Sprint 3 es completar el ciclo de uso de OsoSense con las User Stories pendientes del Product Backlog (sección 3.3) y las mejoras de la validación. Se tomaron, en el orden del Product Backlog, las User Stories de suscripción (US15, US17, US16 y US18), estado del dispositivo (US25), reportes (US40 y US41), calibración (US26 y US30) y comparación de parcelas (US45), y se adelantaron US33 y US34 porque las entrevistas de validación mostraron que el productor necesita saber qué hacer ante una alerta y coordinarla con su familia o su asesor (sección 6.3.3). Al cierre del sprint el equipo incorporó también las seis User Stories que quedaban en el Product Backlog: invitar a un familiar (US14), tendencia de salinidad (US29), notificación móvil (US32), datos meteorológicos (US42), filtros del tablero del asesor (US44) y mensajes del API en el idioma pedido (TS05), con las tareas T77 a T83. TS07 a TS10 ya se entregaron en el Sprint 2 con las tareas T50 y T51. Con ello el Product Backlog queda vacío.
 
 El tablero del sprint está en el mismo tablero público de Trello de los sprints anteriores: https://trello.com/b/adykOjs5/ososense-backlog
+
+<div align="center">
+<img src="../assets/sprint-3/trello-sprint-3.png" alt="Tablero de Trello con las 55 User Stories y Technical Stories en Done y las listas Product Backlog, Sprint Backlog e In Progress vacías" width="800">
+<p><em>Figura 6.55. Tablero de Trello al cierre del Sprint 3: las 55 historias del Product Backlog en Done y las listas Product Backlog, Sprint Backlog e In Progress vacías.</em></p>
+</div>
 
 <table>
   <tr><th>Sprint #</th><th colspan="7">Sprint 3</th></tr>
@@ -1314,9 +1319,16 @@ El tablero del sprint está en el mismo tablero público de Trello de los sprint
   <tr><td>—</td><td>Tarea técnica</td><td>T74</td><td>Compilación del APK</td><td>Workflow de GitHub Actions que compila el APK firmado y publica un pre-release.</td><td>3</td><td>Encalada Salazar, Alexis</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T75</td><td>Documentación y pruebas de IAM</td><td>README del RESTful API y documentación y pruebas unitarias de los value objects del contexto IAM.</td><td>4</td><td>Ortiz Alarcon, Victor Nicolas</td><td>Done</td></tr>
   <tr><td>—</td><td>Tarea técnica</td><td>T76</td><td>Release final</td><td>Crear <code>release/0.4.0</code> en cada repositorio, subir la versión a 0.4.0, integrarla en <code>develop</code> y desplegar las versiones finales.</td><td>4</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US14</td><td>Invitar familiar a parcela</td><td>T77</td><td>Invitaciones familiares en el API</td><td>Invitar por correo, aceptar dentro de 7 días, revocar y dar al familiar acceso de solo lectura a las parcelas y alertas del productor.</td><td>6</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US14</td><td>Invitar familiar a parcela</td><td>T78</td><td>Mi familia en la Web App</td><td>Pantalla para invitar y revocar, aceptar invitaciones recibidas y ver en modo lectura las parcelas de la familia.</td><td>5</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US29</td><td>Visualizar tendencia de salinidad</td><td>T79</td><td>Tendencia con 30 lecturas</td><td>Clasificar la tendencia como ascendente, estable o descendente con al menos 30 lecturas y avisar cuando los datos no alcanzan.</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US32</td><td>Recibir notificación móvil</td><td>T80</td><td>Avisos en el teléfono</td><td>Notificación del sistema por cada alerta nueva para el productor y su asesor, con reintento cuando el teléfono recupera la conexión.</td><td>6</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US42</td><td>Correlacionar datos meteorológicos</td><td>T81</td><td>Precipitación en la serie histórica</td><td>Superponer la lluvia diaria de Open-Meteo sobre la conductividad de la parcela y avisar si el servicio no responde.</td><td>5</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>US44</td><td>Filtrar parcelas supervisadas</td><td>T82</td><td>Orden y filtros del asesor</td><td>Ordenar por nivel de salinidad y filtrar por nivel, cultivo o cliente, con aviso y opción de limpiar filtros cuando no hay resultados.</td><td>3</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
+  <tr><td>TS05</td><td>Internacionalizar mensajes del API</td><td>T83</td><td>Mensajes del API en español e inglés</td><td>Devolver los mensajes de error en español con la cabecera <code>Accept-Language: es-419</code> y en inglés para idiomas no soportados.</td><td>4</td><td>Santiago Peña, Andreow Jomark</td><td>Done</td></tr>
 </table>
 
-La suma de Story Points del sprint es 59: US15 (8), US17 (3), US16 (3), US18 (3), US25 (5), US40 (8), US41 (5), US26 (8), US30 (3), US45 (5), US33 (5) y US34 (3). Las tareas técnicas T71 a T76 no suman Story Points: aplican las recomendaciones de la validación y preparan la versión final de los productos.
+La suma de Story Points del sprint es 95: US15 (8), US17 (3), US16 (3), US18 (3), US25 (5), US40 (8), US41 (5), US26 (8), US30 (3), US45 (5), US33 (5) y US34 (3), que forman el compromiso inicial de 59, más las seis historias del cierre: US14 (5), US29 (8), US32 (5), US42 (8), US44 (5) y TS05 (5). Las tareas técnicas T71 a T76 no suman Story Points: aplican las recomendaciones de la validación y preparan la versión final de los productos.
 
 #### 6.2.3.4. Development Evidence for Sprint Review
 
@@ -1528,118 +1540,127 @@ Al cierre del Sprint 3 el productor contrata y administra su plan, ve qué hacer
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-alertas-que-hacer.png" alt="Alerta con la lectura, la acción recomendada y el enlace para compartir por WhatsApp" width="800">
-<p><em>Figura 6.55. Alerta Muy alta con la lectura en dS/m junto al umbral, «Qué hacer» y «Compartir por WhatsApp» (US33, US34).</em></p>
+<p><em>Figura 6.56. Alerta Muy alta con la lectura en dS/m junto al umbral, «Qué hacer» y «Compartir por WhatsApp» (US33, US34).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-suscripcion.png" alt="Suscripción con el plan actual, las parcelas usadas y los planes disponibles" width="800">
-<p><em>Figura 6.56. Suscripción del productor: plan vigente, parcelas usadas frente al límite y cambio o cancelación del plan (US15–US18).</em></p>
+<p><em>Figura 6.57. Suscripción del productor: plan vigente, parcelas usadas frente al límite y cambio o cancelación del plan (US15–US18).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-usar-mi-ubicacion.png" alt="Registro de parcela con el botón Usar mi ubicación" width="800">
-<p><em>Figura 6.57. Registro de parcela con «Usar mi ubicación» para llenar la latitud y la longitud (hallazgos 5 y 10 de la sección 6.3.3).</em></p>
+<p><em>Figura 6.58. Registro de parcela con «Usar mi ubicación» para llenar la latitud y la longitud (hallazgos 5 y 10 de la sección 6.3.3).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-detalle-accesos.png" alt="Detalle de parcela del asesor con los accesos a comparar y calibrar" width="800">
-<p><em>Figura 6.58. Detalle de la parcela para el asesor con los accesos a «Comparar parcelas» y «Calibración» (hallazgo 13 de la sección 6.3.3).</em></p>
+<p><em>Figura 6.59. Detalle de la parcela para el asesor con los accesos a «Comparar parcelas» y «Calibración» (hallazgo 13 de la sección 6.3.3).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-comparar.png" alt="Comparación de dos parcelas con la parcela de origen ya elegida" width="800">
-<p><em>Figura 6.59. Comparación de parcelas abierta desde el detalle: El Mirador viene elegida y se suma Campo Este (US45).</em></p>
+<p><em>Figura 6.60. Comparación de parcelas abierta desde el detalle: El Mirador viene elegida y se suma Campo Este (US45).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-calibracion.png" alt="Calibración con el sensor de la parcela ya elegido" width="800">
-<p><em>Figura 6.60. Calibración abierta desde el detalle con el sensor de la parcela ya elegido (US26, US30).</em></p>
+<p><em>Figura 6.61. Calibración abierta desde el detalle con el sensor de la parcela ya elegido (US26, US30).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-s3-reportes-guardados.png" alt="Vista previa del reporte con los reportes guardados en la plataforma" width="800">
-<p><em>Figura 6.61. Reporte de la parcela con la lista de reportes guardados en la plataforma y su PDF (US40, US41).</em></p>
+<p><em>Figura 6.62. Reporte de la parcela con la lista de reportes guardados en la plataforma y su PDF (US40, US41).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-fuentes.png" alt="Sección de impacto del Landing Page con las fuentes de las cifras" width="800">
-<p><em>Figura 6.62. Landing Page con la fuente de cada cifra de salinización: ONERN, MIDAGRI y FAO (hallazgos 15 y 16 de la sección 6.3.3).</em></p>
+<p><em>Figura 6.63. Landing Page con la fuente de cada cifra de salinización: ONERN, MIDAGRI y FAO (hallazgos 15 y 16 de la sección 6.3.3).</em></p>
 </div>
 
 En el Sprint 3 también se ajustó el contenido del Landing Page en los beneficios, las capacidades, el proceso de implementación, los planes y las preguntas frecuentes.
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-beneficios.png" alt="Beneficios del Landing Page con avisos en la web y la app, ahorro frente al laboratorio y respaldo sin internet" width="800">
-<p><em>Figura 6.63. Beneficios del Landing Page: alertas en la web y la app que se comparten por WhatsApp, ahorro frente a un análisis de laboratorio y respaldo del gateway sin internet.</em></p>
+<p><em>Figura 6.64. Beneficios del Landing Page: alertas en la web y la app que se comparten por WhatsApp, ahorro frente a un análisis de laboratorio y respaldo del gateway sin internet.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-capacidades.png" alt="Capacidades del Landing Page con telemetría, dispositivo, tablero y asesoría" width="800">
-<p><em>Figura 6.64. Capacidades del Landing Page: telemetría cada 15 minutos, dispositivo con sonda de 150 mm y sellado IP65, franja de salinidad con reportes en PDF y asesoría con calibración.</em></p>
+<p><em>Figura 6.65. Capacidades del Landing Page: telemetría cada 15 minutos, dispositivo con sonda de 150 mm y sellado IP65, franja de salinidad con reportes en PDF y asesoría con calibración.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-proceso.png" alt="Proceso de implementación del Landing Page en cuatro pasos" width="800">
-<p><em>Figura 6.65. Proceso de implementación del Landing Page: registro de la parcela, instalación con el código del dispositivo, umbral por cultivo y acción ante cada alerta.</em></p>
+<p><em>Figura 6.66. Proceso de implementación del Landing Page: registro de la parcela, instalación con el código del dispositivo, umbral por cultivo y acción ante cada alerta.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-planes.png" alt="Planes Piloto, Productor y Asesor Pro del Landing Page con sus precios" width="800">
-<p><em>Figura 6.66. Planes del Landing Page: Piloto (S/ 0, una parcela), Productor (S/ 15 por parcela al mes) y Asesor Pro (S/ 89 al mes, hasta 15 parcelas), con el kit OsoSense de S/ 390 aparte.</em></p>
+<p><em>Figura 6.67. Planes del Landing Page: Piloto (S/ 0, una parcela), Productor (S/ 15 por parcela al mes) y Asesor Pro (S/ 89 al mes, hasta 15 parcelas), con el kit OsoSense de S/ 390 aparte.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/landing-s3-faq.png" alt="Preguntas frecuentes del Landing Page con las respuestas abiertas" width="800">
-<p><em>Figura 6.67. Preguntas frecuentes del Landing Page con las respuestas sobre la señal, la instalación, la batería y el uso de la plataforma.</em></p>
+<p><em>Figura 6.68. Preguntas frecuentes del Landing Page con las respuestas sobre la señal, la instalación, la batería y el uso de la plataforma.</em></p>
 </div>
 
 La Mobile App de la versión 0.4.0 incluye «Qué hacer», «Compartir alerta» con el menú de Android y «Usar mi ubicación» en el registro de la parcela.
 
-En un teléfono Android, con una cuenta de productor, la Mobile App inicia sesión, muestra en el inicio el estado de la parcela y reúne en el perfil las fincas, los dispositivos, el catálogo de cultivos, las preferencias de notificación y la suscripción (Figura 6.68). Las preferencias fijan desde qué nivel de salinidad llegan los avisos y por qué canal, el catálogo muestra el umbral de ECe de cada cultivo y la lista de dispositivos indica el estado del sensor OS-014, su último reporte y el acceso a la calibración (Figura 6.69).
+En un teléfono Android, con una cuenta de productor, la Mobile App inicia sesión, muestra en el inicio el estado de la parcela y reúne en el perfil las fincas, los dispositivos, el catálogo de cultivos, las preferencias de notificación y la suscripción (Figura 6.69). Las preferencias fijan desde qué nivel de salinidad llegan los avisos y por qué canal, el catálogo muestra el umbral de ECe de cada cultivo y la lista de dispositivos indica el estado del sensor OS-014, su último reporte y el acceso a la calibración (Figura 6.70).
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-01-inicio-sesion.png" alt="Inicio de sesión de la Mobile App en un teléfono Android" width="260">
 <img src="../assets/sprint-3/mobile-s3-02-inicio.png" alt="Inicio de la Mobile App con el estado de la parcela" width="260">
 <img src="../assets/sprint-3/mobile-s3-03-perfil.png" alt="Perfil del productor en la Mobile App" width="260">
-<p><em>Figura 6.68. Mobile App en un teléfono Android: inicio de sesión, inicio con el estado de la parcela y perfil del productor.</em></p>
+<p><em>Figura 6.69. Mobile App en un teléfono Android: inicio de sesión, inicio con el estado de la parcela y perfil del productor.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-04-notificaciones.png" alt="Preferencias de notificación en la Mobile App" width="260">
 <img src="../assets/sprint-3/mobile-s3-05-catalogo-cultivos.png" alt="Catálogo de cultivos con su umbral de ECe en la Mobile App" width="260">
 <img src="../assets/sprint-3/mobile-s3-06-dispositivos.png" alt="Lista de dispositivos con el sensor OS-014 en la Mobile App" width="260">
-<p><em>Figura 6.69. Mobile App en un teléfono Android: preferencias de notificación, catálogo de cultivos con su umbral de ECe y sensor OS-014 con su último reporte y el acceso a «Calibrar».</em></p>
+<p><em>Figura 6.70. Mobile App en un teléfono Android: preferencias de notificación, catálogo de cultivos con su umbral de ECe y sensor OS-014 con su último reporte y el acceso a «Calibrar».</em></p>
 </div>
 
-Las Figuras 6.70 a 6.73 muestran el diseño de las pantallas de la Mobile App 0.4.0 que cubren las User Stories del Sprint 3. Se construyeron a partir del código de la aplicación (textos, colores de la guía de estilo de la sección 5.1 y planes del RESTful API), sin emulador, con datos de ejemplo de una parcela de palta con su sensor OS-014.
+Las Figuras 6.71 a 6.74 muestran el diseño de las pantallas de la Mobile App 0.4.0 que cubren las User Stories del Sprint 3. Se construyeron a partir del código de la aplicación (textos, colores de la guía de estilo de la sección 5.1 y planes del RESTful API), sin emulador, con datos de ejemplo de una parcela de palta con su sensor OS-014.
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-07-alerta-que-hacer.png" alt="Alerta con Qué hacer y Compartir alerta" width="220">
 <img src="../assets/sprint-3/mobile-s3-08-compartir-whatsapp.png" alt="Menú de compartir de Android con WhatsApp" width="220">
 <img src="../assets/sprint-3/mobile-s3-09-usar-mi-ubicacion.png" alt="Nueva parcela con Usar mi ubicación" width="220">
-<p><em>Figura 6.70. Mobile App: alerta con «Qué hacer» y «Compartir alerta» (US33, US34), menú de compartir de Android con WhatsApp y registro de parcela con «Usar mi ubicación» (T71).</em></p>
+<p><em>Figura 6.71. Mobile App: alerta con «Qué hacer» y «Compartir alerta» (US33, US34), menú de compartir de Android con WhatsApp y registro de parcela con «Usar mi ubicación» (T71).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-10-suscripcion-limite.png" alt="Mi suscripción con el límite de parcelas alcanzado" width="220">
 <img src="../assets/sprint-3/mobile-s3-11-confirmar-plan.png" alt="Confirmación para cambiar al plan Basic" width="220">
 <img src="../assets/sprint-3/mobile-s3-12-cancelar-solicitud.png" alt="Plan pendiente de pago y cancelación de la solicitud" width="220">
-<p><em>Figura 6.71. Mobile App: suscripción con el límite de parcelas alcanzado (US16, US17), confirmación del cambio de plan (US15) y cancelación de la solicitud pendiente (US18).</em></p>
+<p><em>Figura 6.72. Mobile App: suscripción con el límite de parcelas alcanzado (US16, US17), confirmación del cambio de plan (US15) y cancelación de la solicitud pendiente (US18).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-13-detalle-tendencia.png" alt="Detalle de parcela con la tendencia de salinidad" width="220">
 <img src="../assets/sprint-3/mobile-s3-14-estado-dispositivos.png" alt="Estado de los dispositivos" width="220">
-<p><em>Figura 6.72. Mobile App: detalle de la parcela con la tendencia de la ECe frente al umbral del cultivo (US29) y estado de los dispositivos con su último reporte y su última calibración (US25).</em></p>
+<p><em>Figura 6.73. Mobile App: detalle de la parcela con la tendencia de la ECe frente al umbral del cultivo (US29) y estado de los dispositivos con su último reporte y su última calibración (US25).</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/mobile-s3-15-calibrar-laboratorio.png" alt="Calibración con el resultado de laboratorio" width="220">
 <img src="../assets/sprint-3/mobile-s3-16-registrar-accion.png" alt="Registro de la acción ante una alerta" width="220">
-<p><em>Figura 6.73. Mobile App: calibración del sensor con el resultado de laboratorio (US26, US30) y registro de la acción correctiva que resuelve la alerta.</em></p>
+<p><em>Figura 6.74. Mobile App: calibración del sensor con el resultado de laboratorio (US26, US30) y registro de la acción correctiva que resuelve la alerta.</em></p>
 </div>
 
-<!-- TODO(equipo): subir a Microsoft Stream el video entregables/navegacion/upc-pre-202620-1asi0572-8735-osoterra-productnavigation-sprint-3.mp4 y agregar aquí: Video de la navegación del Sprint 3: <enlace completo>. -->
+Video de la navegación del Sprint 3 (Web App y Mobile App 0.4.0): <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202317362_upc_edu_pe/IQB_FRT6vWu9TrvB8KY5omtwATwSNQHWnlaTCD7RESxtEo4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Q7U2at>
+
+**Historias incorporadas al cierre del Sprint 3**
+
+- **US14 · Invitar familiar a parcela.** En la Web App, el productor abre «Mi familia», escribe el correo de un familiar y ve cada invitación con su estado y su vencimiento; puede revocarla. El familiar acepta la invitación desde su cuenta y ve «Parcelas de mi familia» en modo lectura, con las lecturas y las alertas, sin poder registrar acciones ni editar. Una invitación con más de siete días ya no se puede aceptar y la aplicación pide solicitar una nueva.
+- **US29 · Visualizar tendencia de salinidad.** Con al menos 30 lecturas en el periodo, la vista del asesor muestra la línea de tendencia y la clasifica como ascendente, estable o descendente; con menos lecturas informa que los datos no alcanzan para una tendencia confiable.
+- **US32 · Recibir notificación móvil.** La Mobile App revisa las alertas en segundo plano y muestra una notificación del sistema por cada alerta nueva, con el nivel, la parcela, la ECe y «Qué hacer»; al tocarla abre la pestaña Alertas. El asesor vinculado también la recibe. Si el teléfono no tiene conexión, la alerta queda en el centro de alertas y la revisión se repite cuando vuelve la conexión.
+- **US42 · Correlacionar datos meteorológicos.** En la serie histórica de una parcela con coordenadas, la Web App superpone la precipitación diaria de Open-Meteo sobre la conductividad eléctrica. Si el servicio externo no responde, muestra las lecturas propias y un aviso de que la información meteorológica no está disponible.
+- **US44 · Filtrar parcelas supervisadas.** El tablero del asesor ordena por nivel de salinidad, con las parcelas críticas primero, y filtra por nivel, cultivo o cliente; si un filtro no encuentra parcelas, lo indica y ofrece limpiar los filtros.
+- **TS05 · Internacionalizar mensajes del API.** El RESTful API responde sus mensajes de error en español cuando la petición trae `Accept-Language: es-419` y en inglés cuando el idioma no está soportado.
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -1655,36 +1676,42 @@ La documentación OpenAPI sigue publicada con el RESTful API, que desde el cierr
 | `/api/v1/plot-reports` | Guardar reporte de parcela | POST | `POST /api/v1/plot-reports` | Cuerpo: `plotId`, `periodStart`, `periodEnd` | `201 Created` con `id`, `plotId`, `generatedBy`, el periodo y `generatedAt`. |
 | `/api/v1/plot-reports` | Listar reportes de una parcela | GET | `GET /api/v1/plot-reports?plotId=4` | Consulta: `plotId` | `200 OK` con los reportes de la parcela. |
 | `/api/v1/plot-reports/{id}/export` | Descargar el PDF del reporte | GET | `GET /api/v1/plot-reports/12/export` | Ruta: `id` | `200 OK` con el documento `application/pdf`. |
+| `/api/v1/family-invitations` | Invitar a un familiar (US14) | POST | `POST /api/v1/family-invitations` | Cuerpo `inviteeEmail` | `201` con la invitación (`PENDING`, vence en 7 días) |
+| `/api/v1/family-invitations` | Listar invitaciones enviadas y recibidas (US14) | GET | `GET /api/v1/family-invitations` | — | `200` con la lista de invitaciones |
+| `/api/v1/family-invitations/{id}/acceptance` | Aceptar una invitación (US14) | POST | `POST /api/v1/family-invitations/7/acceptance` | `id` en la ruta | `200` (`ACCEPTED`); `409` si no está pendiente; `410` si venció; `403` si no es el invitado |
+| `/api/v1/family-invitations/{id}` | Revocar una invitación (US14) | DELETE | `DELETE /api/v1/family-invitations/7` | `id` en la ruta | `204` (`REVOKED`) y se retira el acceso |
+| `/api/v1/shared-plots` | Parcelas compartidas con el familiar (US14) | GET | `GET /api/v1/shared-plots` | — | `200` con las parcelas en modo lectura |
+| Todos los endpoints | Mensajes en el idioma pedido (TS05) | — | Cabecera `Accept-Language: es-419` | `Accept-Language` | Mensajes de error en español; en inglés si el idioma no está soportado |
 
 Desde el Sprint 3 todos los endpoints de fincas, parcelas, dispositivos, lecturas, alertas, suscripciones y reportes responden `403 Forbidden` cuando el recurso no es del usuario ni de un productor que aceptó su vínculo de asesoría.
 
-La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.74), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.75).
+La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.75), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.76).
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-all-modules.png" alt="Swagger UI del RESTful API en Render con la definición All modules" width="800">
-<p><em>Figura 6.74. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
+<p><em>Figura 6.75. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-analytics-reporting.png" alt="Swagger UI del RESTful API en Render con la definición Analytics and Reporting" width="800">
-<p><em>Figura 6.75. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
+<p><em>Figura 6.76. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
 </div>
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
 El Sprint 3 cierra con la versión 0.4.0 de todos los productos, siguiendo GitFlow:
 
-1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.76).
+1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.77).
 2. **Versión.** El RESTful API (`pom.xml`, commit `1821054`), la Web App (`package.json`, commit `30c1787`) y la Mobile App (`versionName` 0.4.0 y `versionCode` 4, commit `377ac1b`) suben su versión a 0.4.0. El Edge Service, la Embedded Application y el Landing Page no llevan número de versión en su código.
 3. **Verificación.** Antes de integrar se ejecutaron las suites de la sección 6.2.3.5 y se compiló el firmware (15 % de RAM y 86,9 % de flash).
 4. **Integración.** `release/0.4.0` se integró en `develop` con *merge* sin *fast-forward*: RESTful API `7792910`, Web App `e9f7ab9` y Mobile App `58682a0`. En el Edge Service, la Embedded Application y el Landing Page la release coincide con `develop`.
 
 <div align="center">
 <img src="../assets/sprint-3/release-branches-backend.png" alt="Ramas del RESTful API con release/0.4.0 junto a develop" width="800">
-<p><em>Figura 6.76. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
+<p><em>Figura 6.77. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
 </div>
 
-5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.77); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.78).
+5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.78); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.79).
 6. **Aplicaciones conectadas a Render.** La Web App (`7559972`) y la Mobile App (`958e73e`) cambiaron la URL del API a https://ososense-backend.onrender.com/api/v1. El APK de la Mobile App que apunta a Render se publicó en la rama `apk` del repositorio (`304264c`).
 7. **Cierre de ramas.** Con todo integrado en `develop`, el 29/11/2026 se eliminaron de los siete repositorios las ramas ya fusionadas (`feature/*`, `fix/*`, `chore/*`, `ci/*`, `deploy/*` y `release/0.4.0`). Quedan `main`, `develop`, la rama `apk` de la Mobile App y las `release/0.3.0` de la Web App y la Mobile App, que tienen commits propios del AV2.
 
@@ -1696,21 +1723,21 @@ El Sprint 3 cierra con la versión 0.4.0 de todos los productos, siguiendo GitFl
 | Landing Page | GitHub Pages | `535a777` | 29/11/2026 | Activo: fuentes de las cifras y contenido alineado con el informe (beneficios, capacidades, proceso, planes y preguntas frecuentes) |
 | Mobile App | GitHub (rama `apk`, archivo `ososense-app-movil.apk`) | `304264c` | 26/11/2026 | Activo: APK de la versión 0.4.0 conectado al API en Render |
 
-*Despliegues de la Web App y del Landing Page registrados en la pestaña Deployments de cada repositorio, consultados con la API de GitHub el 29/11/2026. Despliegue del RESTful API según la consola de Render (Figuras 6.77 y 6.78); la fecha es la del commit desplegado. La documentación del API desplegado se muestra en las Figuras 6.74 y 6.75.*
+*Despliegues de la Web App y del Landing Page registrados en la pestaña Deployments de cada repositorio, consultados con la API de GitHub el 29/11/2026. Despliegue del RESTful API según la consola de Render (Figuras 6.78 y 6.79); la fecha es la del commit desplegado. La documentación del API desplegado se muestra en las Figuras 6.75 y 6.76.*
 
 <div align="center">
 <img src="../assets/sprint-3/render-services.png" alt="Servicios de OsoSense en la consola de Render" width="800">
-<p><em>Figura 6.77. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
+<p><em>Figura 6.78. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/render-deploys.png" alt="Despliegues del servicio ososense-backend en Render" width="800">
-<p><em>Figura 6.78. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
+<p><em>Figura 6.79. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-vercel.png" alt="Web App 0.4.0 publicada en Vercel" width="800">
-<p><em>Figura 6.79. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
+<p><em>Figura 6.80. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
 </div>
 
 El Edge Service y la Embedded Application siguen sin desplegarse en la nube: el Edge Service corre en el gateway de la parcela y la Embedded Application se carga en el ESP32, ambos desde la rama `develop` de su repositorio.
@@ -1721,17 +1748,17 @@ Las capturas muestran los commits de `develop` en los repositorios de producto c
 
 <div align="center">
 <img src="../assets/sprint-3/commits-backend.png" alt="Commits del RESTful API en develop" width="800">
-<p><em>Figura 6.80. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
+<p><em>Figura 6.81. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-webapp.png" alt="Commits de la Web App en develop" width="800">
-<p><em>Figura 6.81. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
+<p><em>Figura 6.82. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-mobile.png" alt="Commits de la Mobile App en develop" width="800">
-<p><em>Figura 6.82. Commits de la Mobile App en <code>develop</code>.</em></p>
+<p><em>Figura 6.83. Commits de la Mobile App en <code>develop</code>.</em></p>
 </div>
 
 | Integrante | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
@@ -1919,7 +1946,7 @@ En la tarea P-T1 el titular del inicio del productor dice «2 de tus 2 parcelas 
 
 <div align="center">
 <img src="../assets/validation/heuristica-1.png" alt="Inicio del productor con el titular de dos parcelas que necesitan atención y el Lote Palta en nivel normal" width="700">
-<p><em>Figura 6.83. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
+<p><em>Figura 6.84. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
 </div>
 
 **Recomendación:**
@@ -1936,7 +1963,7 @@ Con la Web App conectada al RESTful API y con cuentas reales, «Mis clientes» (
 
 <div align="center">
 <img src="../assets/validation/heuristica-2.png" alt="Etiqueta Datos de demostración en Mis clientes, términos y condiciones de prototipo y nota del reporte" width="700">
-<p><em>Figura 6.84. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
+<p><em>Figura 6.85. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
 </div>
 
 **Recomendación:**
@@ -1953,7 +1980,7 @@ Los dos segmentos son productores y asesores de la costa norte del Perú, pero e
 
 <div align="center">
 <img src="../assets/validation/heuristica-3.png" alt="Encabezado del Landing Page en inglés con el selector EN ES y el inicio de la Web App en inglés" width="700">
-<p><em>Figura 6.85. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
+<p><em>Figura 6.86. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
 </div>
 
 **Recomendación:**
@@ -1970,7 +1997,7 @@ La Web App clasifica las alertas como «Crítica», «Advertencia» y «Vigilanc
 
 <div align="center">
 <img src="../assets/validation/heuristica-4.png" alt="Alerta Alta y preferencias Media Alta Crítica en la Mobile App frente a las tarjetas Crítica Advertencia Vigilancia de la Web App" width="700">
-<p><em>Figura 6.86. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
+<p><em>Figura 6.87. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
 </div>
 
 **Recomendación:**
@@ -1987,7 +2014,7 @@ En la tarea P-T2, «Agregar parcela» pide «Latitud (-90 a 90)» y «Longitud (
 
 <div align="center">
 <img src="../assets/validation/heuristica-5.png" alt="Formulario Agregar parcela con latitud y longitud en cero y cultivo Cebada elegido por defecto" width="700">
-<p><em>Figura 6.87. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
+<p><em>Figura 6.88. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
 </div>
 
 **Recomendación:**
@@ -2004,7 +2031,7 @@ La salinidad aparece con tres siglas distintas: «CEe 4.0 dS/m» en el Landing P
 
 <div align="center">
 <img src="../assets/validation/heuristica-6.png" alt="Etiqueta CEe 4.0 dS/m del Landing Page, formulario de calibración con ECe de laboratorio y texto CE del inicio" width="700">
-<p><em>Figura 6.88. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
+<p><em>Figura 6.89. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
 </div>
 
 **Recomendación:**
@@ -2021,7 +2048,7 @@ En el Landing Page, «Contact» del menú y «Support» del pie de página lleva
 
 <div align="center">
 <img src="../assets/validation/heuristica-7.png" alt="Pie de página del Landing Page con los enlaces Contact, Installation guides y Support" width="700">
-<p><em>Figura 6.89. Problema 7: pie de página del Landing Page.</em></p>
+<p><em>Figura 6.90. Problema 7: pie de página del Landing Page.</em></p>
 </div>
 
 **Recomendación:**
@@ -2038,7 +2065,7 @@ Con la Web App en un ancho de 390 px (tarea P-T3 desde el navegador del celular)
 
 <div align="center">
 <img src="../assets/validation/heuristica-8.png" alt="Tabla de alertas de la Web App en un ancho de 390 px con las columnas de acciones fuera de la pantalla" width="390">
-<p><em>Figura 6.90. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
+<p><em>Figura 6.91. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
 </div>
 
 **Recomendación:**
@@ -2055,7 +2082,7 @@ En el detalle de parcela de la Mobile App (tareas P-T5 y A-T6), «Conductividad 
 
 <div align="center">
 <img src="../assets/validation/heuristica-9.png" alt="Gráfico Conductividad en el tiempo de la Mobile App sin valores en los ejes" width="540">
-<p><em>Figura 6.91. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
+<p><em>Figura 6.92. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
 </div>
 
 **Recomendación:**
@@ -2102,8 +2129,8 @@ En las preguntas de cierre, los participantes de las entrevistas 1, 3 y 5 le die
 
 En este video se presenta OsoSense y sus productos.
 
-[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/ot4PL7q7SNo/hqdefault.jpg)](https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC)
+[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/w_x2wuk9YDg/hqdefault.jpg)](https://youtu.be/w_x2wuk9YDg?si=iqBps8AFJMKfx_5J)
 
-Enlace: <https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC>
+Enlace: <https://youtu.be/w_x2wuk9YDg?si=iqBps8AFJMKfx_5J>
 
 Duración: 0:51

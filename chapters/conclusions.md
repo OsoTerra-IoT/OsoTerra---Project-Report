@@ -29,18 +29,22 @@ Al cierre del Sprint 3 (TB2), OsoSense es una solución IoT completa en su prime
 | HS-07. Reportes exportables | Los asesores generan un reporte con lecturas, tendencia y recomendación. | La Web App genera el reporte en PDF y lo guarda en la plataforma (sección 6.2.3.6); no se evaluó con asesores. | Sin evidencia suficiente |
 | HS-08. Servicio de borde | Las lecturas sin conexión se conservan y se sincronizan al volver la conectividad. | Prueba de punta a punta del 22 de octubre y pruebas del Edge Service (sección 6.2.2.6). | Validada en prueba técnica |
 | HS-09. Calibración con laboratorio | Los usuarios revisan la comparación y declaran confiable la lectura. | La calibración guarda el factor en el dispositivo (sección 6.2.3.5); la comparación de la entrevista 5 se completó con ayuda y no hubo un análisis de laboratorio con el prototipo. | Sin evidencia suficiente |
-| HS-10. Información meteorológica | Los usuarios relacionan un cambio en las lecturas con un evento meteorológico. | US42 quedó en el Product Backlog y no se implementó. | No evaluada |
+| HS-10. Información meteorológica | Los usuarios relacionan un cambio en las lecturas con un evento meteorológico. | La Web App superpone la precipitación diaria de Open-Meteo sobre la conductividad de la parcela y avisa si el servicio no responde (US42, sección 6.2.3.6); todavía no se evaluó con asesores. | Validada en prueba técnica |
 | HS-11. Landing Page por segmento | Los visitantes identifican la propuesta de valor de su rol y se registran o piden contacto. | En las cuatro sesiones con tareas se entendió la propuesta y el precio (P-T1 y A-T1), dos de ellas con ayuda; la conversión no se midió. | Validada parcialmente |
 | HS-12. Plan gratuito | Los productores prueban la solución sin pago recurrente y completan el registro y el monitoreo. | El plan Free permite dos parcelas y el límite se controla en el API (sección 6.2.3.7); no se midió la activación con productores reales. | Validada parcialmente |
 
 En resumen, las hipótesis de funcionalidad (HS-02, HS-05 y HS-08) se cumplen en pruebas técnicas, y las de valor para el usuario tienen evidencia parcial o todavía no tienen evidencia, porque la validación se hizo con seis sesiones remotas, sobre datos de demostración y sin la Mobile App. Las calificaciones de 4 y 5 sobre 5 que dieron los participantes de las entrevistas 1, 3 y 5 sugieren una buena recepción, pero no reemplazan la medición de los criterios de éxito.
 
+**Logros del proyecto.** Al cierre del TB2 el equipo entregó las 55 User Stories y Technical Stories del Product Backlog en tres sprints: 17 en el Sprint 1, 14 en el Sprint 2 y 24 en el Sprint 3 (95 Story Points), todas en Done en el tablero de Trello (Figura 6.55). Los seis productos (Landing Page, Web App, Mobile App, RESTful API, Edge Service y Embedded Application) están en la versión 0.4.0: el Landing Page y la Web App publicados en GitHub Pages y Vercel, el RESTful API desplegado en Render con PostgreSQL y el APK de la Mobile App publicado en el repositorio. A esto se suma un prototipo físico que mide el suelo real y aplica la contingencia de lavado con una minibomba (sección 5.6), seis entrevistas de validación con sus hallazgos aplicados en el último sprint y la documentación de dominio, arquitectura y diseño que sustenta cada decisión.
+
+**Lecciones del equipo.** El trabajo por bounded contexts permitió que cada producto avanzara en paralelo sobre contratos claros del RESTful API; el Edge Service y la contingencia mostraron que una solución IoT para la costa norte tiene que funcionar sin conexión; y las entrevistas de validación cambiaron prioridades concretas, como explicar qué hacer ante una alerta y citar las fuentes de las cifras. Como aspecto por mejorar, el volumen de commits se concentró en pocos integrantes: en un siguiente proyecto conviene repartir desde el Sprint Planning tareas pequeñas de código por persona y revisarlas siempre por pull request.
+
 **Recomendaciones y roadmap.** Los siguientes pasos para los productos digitales de OsoSense, en orden de prioridad:
 
 1. **Piloto en campo (corto plazo).** Instalar el prototipo físico en dos o tres parcelas de la costa norte durante una campaña, comparar sus lecturas con un análisis de laboratorio y medir cuántas veces los productores consultan la plataforma y qué acciones registran. Este piloto da la evidencia que falta para HS-01, HS-04, HS-07 y HS-09 y para los criterios de éxito del Problem Statement.
-2. **Avisos fuera de la aplicación (corto plazo).** Implementar la notificación móvil de alertas críticas (US32) y un resumen diario para el asesor, como pidieron los participantes (hallazgo 17), y validar la Mobile App con usuarios en su propio teléfono.
+2. **Avisos fuera de la aplicación (corto plazo).** La notificación móvil de alertas (US32) ya está en la Mobile App; falta validarla con productores en su propio teléfono, medir cuánto tardan en atender una alerta crítica y agregar el resumen diario para el asesor que pidieron los participantes (hallazgo 17).
 3. **Datos del asesor (mediano plazo).** Agregar al detalle de la parcela la CE del agua de riego y la lámina aplicada (hallazgo 14), la comparación de parcelas por fechas (hallazgo 18) y un mapa con el estado de todas las parcelas (hallazgo 19).
-4. **Funcionalidades pendientes del backlog (mediano plazo).** Integrar la información meteorológica (US42, HS-10), invitar a un familiar a consultar la parcela (US14) y devolver los mensajes del API en el idioma del usuario (TS05).
+4. **Validar lo entregado al cierre (mediano plazo).** El Product Backlog quedó completo: el acceso de consulta para familiares (US14), la precipitación junto a la conductividad (US42), la tendencia con 30 lecturas (US29), los filtros del asesor (US44) y los mensajes del API en el idioma del usuario (TS05). El siguiente paso es probarlos con productores, familiares y asesores reales y medir si la información meteorológica ayuda a explicar los cambios de salinidad (HS-10).
 5. **Modelo de negocio (mediano plazo).** Activar el cobro de los planes con Stripe, medir la conversión del Landing Page y probar el canal de asesores y cooperativas como vía de adopción (Business Assumptions 4 y 5).
 6. **Operación (continuo).** Mantener el RESTful API desplegado desde `develop` con monitoreo de disponibilidad, firmar el APK con una clave de release para su publicación en Google Play y exigir que todo cambio pase por un pull request revisado por otro integrante.
 
@@ -106,8 +110,28 @@ Ver la sección Student Outcome (<https://github.com/OsoTerra-IoT/OsoTerra---Pro
 
 **Final Project Participant Performance Report — TB1:** <https://docs.google.com/document/d/1j7n73BWaJEBUy44Y54L45U56YjGOs2wfVQAaF9Tb4f4/edit>
 
+**Final Project Participant Performance Report — AV2:** <https://github.com/OsoTerra-IoT/OsoTerra---Project-Report/blob/develop/assets/anexos/upc-pre-202620-1asi0572-8735-osoterra-performance-av2.pdf>
+
+<div align="center">
+<img src="../assets/anexos/performance-av2-p1.png" alt="Participant Performance Report del AV2, página 1" width="250">
+<img src="../assets/anexos/performance-av2-p2.png" alt="Participant Performance Report del AV2, página 2" width="250">
+<p><em>Participant Performance Report del AV2 elaborado por el Team Leader (Encalada Salazar, Alexis): siete integrantes con calificación 20.</em></p>
+</div>
+
+**Final Project Participant Performance Report — TB2:** <https://github.com/OsoTerra-IoT/OsoTerra---Project-Report/blob/develop/assets/anexos/upc-pre-202620-1asi0572-8735-osoterra-performance-tb2.pdf>
+
+<div align="center">
+<img src="../assets/anexos/performance-tb2-p1.png" alt="Participant Performance Report del TB2, página 1" width="250">
+<img src="../assets/anexos/performance-tb2-p2.png" alt="Participant Performance Report del TB2, página 2" width="250">
+<p><em>Participant Performance Report del TB2 elaborado por el Team Leader (Encalada Salazar, Alexis): siete integrantes con calificación 20.</em></p>
+</div>
+
 ### Anexo C. Videos de Exposiciones
 
 **Video de Exposición — AV1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQDVCrvLYWWkT73bHtQrAT8FAbVIPh1q838lp9DUTX9KrDI>
 
 **Video de Exposición — TB1:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u20211g491_upc_edu_pe/IQCuJlB6UOl2Q7WilSEdSIDMAQamml4g5y2GbhekkEvJ1cc>
+
+**Video de Exposición — AV2:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBgUlMowAe6QKOhdhgHneKAAdRrpzMrz7_vnubt5LjbWgk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OrFEYh>
+
+**Video de Exposición — TB2:** <https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318049_upc_edu_pe/IQBC6UW01hgIT4027yuQ9FJjAfrwyFWrO_dSUSUGZQawFII?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c82HpB>
