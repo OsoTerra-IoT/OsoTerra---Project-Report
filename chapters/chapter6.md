@@ -1547,6 +1547,22 @@ Al cierre del Sprint 3 el productor contrata y administra su plan, ve qué hacer
 
 La Mobile App de la versión 0.4.0 incluye «Qué hacer», «Compartir alerta» con el menú de Android y «Usar mi ubicación» en el registro de la parcela.
 
+En un teléfono Android, con una cuenta de productor, la Mobile App inicia sesión, muestra en el inicio el estado de la parcela y reúne en el perfil las fincas, los dispositivos, el catálogo de cultivos, las preferencias de notificación y la suscripción (Figura 6.63). Las preferencias fijan desde qué nivel de salinidad llegan los avisos y por qué canal, el catálogo muestra el umbral de ECe de cada cultivo y la lista de dispositivos indica el estado del sensor OS-014, su último reporte y el acceso a la calibración (Figura 6.64).
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-01-inicio-sesion.png" alt="Inicio de sesión de la Mobile App en un teléfono Android" width="260">
+<img src="../assets/sprint-3/mobile-s3-02-inicio.png" alt="Inicio de la Mobile App con el estado de la parcela" width="260">
+<img src="../assets/sprint-3/mobile-s3-03-perfil.png" alt="Perfil del productor en la Mobile App" width="260">
+<p><em>Figura 6.63. Mobile App en un teléfono Android: inicio de sesión, inicio con el estado de la parcela y perfil del productor.</em></p>
+</div>
+
+<div align="center">
+<img src="../assets/sprint-3/mobile-s3-04-notificaciones.png" alt="Preferencias de notificación en la Mobile App" width="260">
+<img src="../assets/sprint-3/mobile-s3-05-catalogo-cultivos.png" alt="Catálogo de cultivos con su umbral de ECe en la Mobile App" width="260">
+<img src="../assets/sprint-3/mobile-s3-06-dispositivos.png" alt="Lista de dispositivos con el sensor OS-014 en la Mobile App" width="260">
+<p><em>Figura 6.64. Mobile App en un teléfono Android: preferencias de notificación, catálogo de cultivos con su umbral de ECe y sensor OS-014 con su último reporte y el acceso a «Calibrar».</em></p>
+</div>
+
 <!-- TODO(equipo): agregar aquí las capturas de la Mobile App 0.4.0 en un teléfono: alerta con «Qué hacer» y «Compartir alerta», menú de compartir con WhatsApp y registro de parcela con «Usar mi ubicación». -->
 
 #### 6.2.3.7. Services Documentation Evidence for Sprint Review
@@ -1566,33 +1582,33 @@ La documentación OpenAPI sigue publicada con el RESTful API, que desde el cierr
 
 Desde el Sprint 3 todos los endpoints de fincas, parcelas, dispositivos, lecturas, alertas, suscripciones y reportes responden `403 Forbidden` cuando el recurso no es del usuario ni de un productor que aceptó su vínculo de asesoría.
 
-La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.63), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.64).
+La definición *All modules* reúne los endpoints de los seis bounded contexts sobre el servidor de Render (Figura 6.65), y la definición *Analytics and Reporting* agrupa los que el Sprint 3 empezó a usar para la comparación de parcelas y los reportes guardados (Figura 6.66).
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-all-modules.png" alt="Swagger UI del RESTful API en Render con la definición All modules" width="800">
-<p><em>Figura 6.63. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
+<p><em>Figura 6.65. Swagger UI del RESTful API desplegado en Render (https://ososense-backend.onrender.com/swagger-ui.html), con la definición All modules.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/swagger-render-analytics-reporting.png" alt="Swagger UI del RESTful API en Render con la definición Analytics and Reporting" width="800">
-<p><em>Figura 6.64. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
+<p><em>Figura 6.66. Swagger UI del RESTful API desplegado en Render, con la definición Analytics and Reporting: tablero, comparación de parcelas, reportes y tendencias de salinidad.</em></p>
 </div>
 
 #### 6.2.3.8. Software Deployment Evidence for Sprint Review
 
 El Sprint 3 cierra con la versión 0.4.0 de todos los productos, siguiendo GitFlow:
 
-1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.65).
+1. **Rama de release.** Se creó `release/0.4.0` desde `develop` en los seis repositorios de producto (Figura 6.67).
 2. **Versión.** El RESTful API (`pom.xml`, commit `1821054`), la Web App (`package.json`, commit `30c1787`) y la Mobile App (`versionName` 0.4.0 y `versionCode` 4, commit `377ac1b`) suben su versión a 0.4.0. El Edge Service, la Embedded Application y el Landing Page no llevan número de versión en su código.
 3. **Verificación.** Antes de integrar se ejecutaron las suites de la sección 6.2.3.5 y se compiló el firmware (15 % de RAM y 86,9 % de flash).
 4. **Integración.** `release/0.4.0` se integró en `develop` con *merge* sin *fast-forward*: RESTful API `7792910`, Web App `e9f7ab9` y Mobile App `58682a0`. En el Edge Service, la Embedded Application y el Landing Page la release coincide con `develop`.
 
 <div align="center">
 <img src="../assets/sprint-3/release-branches-backend.png" alt="Ramas del RESTful API con release/0.4.0 junto a develop" width="800">
-<p><em>Figura 6.65. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
+<p><em>Figura 6.67. Ramas del RESTful API en GitHub: <code>release/0.4.0</code> integrada en <code>develop</code>.</em></p>
 </div>
 
-5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.66); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.67).
+5. **Despliegue del RESTful API en Render.** El despliegue de Railway del Sprint 2 dejó de estar activo el 05/11/2026; su último despliegue (`dcec068`, 25/10/2026) era anterior a la release 0.4.0. Por eso el RESTful API se desplegó en Render con el pull request #5 del repositorio del Backend (`deploy/render`), integrado en `develop` el 27/11/2026 (`0b073e8`). La rama agrega un `Dockerfile` con JDK 21 y un Render Blueprint (`render.yaml`) que crea el servicio web y su base PostgreSQL, genera `JWT_SECRET` y `EDGE_API_KEY` y fija la hora de Lima (`23d9f34`, `ba75af3`, `17b95b8`). El despliegue incluye la release 0.4.0 (`7792910`) y la corrección del límite del plan gratuito (`fc05b22`). En Render, el proyecto tiene el servicio web `ososense-backend` (Docker) y la base `ososense-db` (PostgreSQL 18), ambos en la región Virginia (Figura 6.68); el servicio está en vivo con el commit `fc05b22` de la rama `deploy/render`, el último de sus cuatro despliegues (Figura 6.69).
 6. **Aplicaciones conectadas a Render.** La Web App (`7559972`) y la Mobile App (`958e73e`) cambiaron la URL del API a https://ososense-backend.onrender.com/api/v1.
 
 | Producto | Plataforma | Commit | Fecha | Estado |
@@ -1606,17 +1622,17 @@ El Sprint 3 cierra con la versión 0.4.0 de todos los productos, siguiendo GitFl
 
 <div align="center">
 <img src="../assets/sprint-3/render-services.png" alt="Servicios de OsoSense en la consola de Render" width="800">
-<p><em>Figura 6.66. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
+<p><em>Figura 6.68. Servicios de OsoSense en Render: <code>ososense-backend</code> desplegado con Docker y la base <code>ososense-db</code> en PostgreSQL 18.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/render-deploys.png" alt="Despliegues del servicio ososense-backend en Render" width="800">
-<p><em>Figura 6.67. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
+<p><em>Figura 6.69. Despliegues del servicio <code>ososense-backend</code> en Render: en vivo con el commit <code>fc05b22</code> de la rama <code>deploy/render</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/webapp-vercel.png" alt="Web App 0.4.0 publicada en Vercel" width="800">
-<p><em>Figura 6.68. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
+<p><em>Figura 6.70. Web App 0.4.0 publicada en Vercel: https://oso-terra-web-application.vercel.app/</em></p>
 </div>
 
 El Edge Service y la Embedded Application siguen sin desplegarse en la nube: el Edge Service corre en el gateway de la parcela y la Embedded Application se carga en el ESP32, ambos desde la rama `develop` de su repositorio.
@@ -1627,17 +1643,17 @@ Las capturas muestran los commits de `develop` en los repositorios de producto c
 
 <div align="center">
 <img src="../assets/sprint-3/commits-backend.png" alt="Commits del RESTful API en develop" width="800">
-<p><em>Figura 6.69. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
+<p><em>Figura 6.71. Commits del RESTful API en <code>develop</code>, con la integración de <code>release/0.4.0</code>.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-webapp.png" alt="Commits de la Web App en develop" width="800">
-<p><em>Figura 6.70. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
+<p><em>Figura 6.72. Commits de la Web App en <code>develop</code>: acción recomendada, accesos del asesor, reportes guardados y release 0.4.0.</em></p>
 </div>
 
 <div align="center">
 <img src="../assets/sprint-3/commits-mobile.png" alt="Commits de la Mobile App en develop" width="800">
-<p><em>Figura 6.71. Commits de la Mobile App en <code>develop</code>.</em></p>
+<p><em>Figura 6.73. Commits de la Mobile App en <code>develop</code>.</em></p>
 </div>
 
 | Integrante | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
@@ -1825,7 +1841,7 @@ En la tarea P-T1 el titular del inicio del productor dice «2 de tus 2 parcelas 
 
 <div align="center">
 <img src="../assets/validation/heuristica-1.png" alt="Inicio del productor con el titular de dos parcelas que necesitan atención y el Lote Palta en nivel normal" width="700">
-<p><em>Figura 6.72. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
+<p><em>Figura 6.74. Problema 1: el titular cuenta como «necesita atención» una parcela en «Nivel normal».</em></p>
 </div>
 
 **Recomendación:**
@@ -1842,7 +1858,7 @@ Con la Web App conectada al RESTful API y con cuentas reales, «Mis clientes» (
 
 <div align="center">
 <img src="../assets/validation/heuristica-2.png" alt="Etiqueta Datos de demostración en Mis clientes, términos y condiciones de prototipo y nota del reporte" width="700">
-<p><em>Figura 6.73. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
+<p><em>Figura 6.75. Problema 2: etiqueta de «Mis clientes», términos y condiciones y nota final de la vista previa del reporte.</em></p>
 </div>
 
 **Recomendación:**
@@ -1859,7 +1875,7 @@ Los dos segmentos son productores y asesores de la costa norte del Perú, pero e
 
 <div align="center">
 <img src="../assets/validation/heuristica-3.png" alt="Encabezado del Landing Page en inglés con el selector EN ES y el inicio de la Web App en inglés" width="700">
-<p><em>Figura 6.74. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
+<p><em>Figura 6.76. Problema 3: Landing Page (arriba) y Web App (abajo) en su primera carga.</em></p>
 </div>
 
 **Recomendación:**
@@ -1876,7 +1892,7 @@ La Web App clasifica las alertas como «Crítica», «Advertencia» y «Vigilanc
 
 <div align="center">
 <img src="../assets/validation/heuristica-4.png" alt="Alerta Alta y preferencias Media Alta Crítica en la Mobile App frente a las tarjetas Crítica Advertencia Vigilancia de la Web App" width="700">
-<p><em>Figura 6.75. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
+<p><em>Figura 6.77. Problema 4: escala de la Mobile App (arriba) y de la Web App (abajo).</em></p>
 </div>
 
 **Recomendación:**
@@ -1893,7 +1909,7 @@ En la tarea P-T2, «Agregar parcela» pide «Latitud (-90 a 90)» y «Longitud (
 
 <div align="center">
 <img src="../assets/validation/heuristica-5.png" alt="Formulario Agregar parcela con latitud y longitud en cero y cultivo Cebada elegido por defecto" width="700">
-<p><em>Figura 6.76. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
+<p><em>Figura 6.78. Problema 5: formulario «Agregar parcela» con sus valores iniciales.</em></p>
 </div>
 
 **Recomendación:**
@@ -1910,7 +1926,7 @@ La salinidad aparece con tres siglas distintas: «CEe 4.0 dS/m» en el Landing P
 
 <div align="center">
 <img src="../assets/validation/heuristica-6.png" alt="Etiqueta CEe 4.0 dS/m del Landing Page, formulario de calibración con ECe de laboratorio y texto CE del inicio" width="700">
-<p><em>Figura 6.77. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
+<p><em>Figura 6.79. Problema 6: siglas de salinidad en el Landing Page, en «Calibración» y en el inicio de la Web App.</em></p>
 </div>
 
 **Recomendación:**
@@ -1927,7 +1943,7 @@ En el Landing Page, «Contact» del menú y «Support» del pie de página lleva
 
 <div align="center">
 <img src="../assets/validation/heuristica-7.png" alt="Pie de página del Landing Page con los enlaces Contact, Installation guides y Support" width="700">
-<p><em>Figura 6.78. Problema 7: pie de página del Landing Page.</em></p>
+<p><em>Figura 6.80. Problema 7: pie de página del Landing Page.</em></p>
 </div>
 
 **Recomendación:**
@@ -1944,7 +1960,7 @@ Con la Web App en un ancho de 390 px (tarea P-T3 desde el navegador del celular)
 
 <div align="center">
 <img src="../assets/validation/heuristica-8.png" alt="Tabla de alertas de la Web App en un ancho de 390 px con las columnas de acciones fuera de la pantalla" width="390">
-<p><em>Figura 6.79. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
+<p><em>Figura 6.81. Problema 8: bandeja de alertas de la Web App en el ancho de un celular.</em></p>
 </div>
 
 **Recomendación:**
@@ -1961,7 +1977,7 @@ En el detalle de parcela de la Mobile App (tareas P-T5 y A-T6), «Conductividad 
 
 <div align="center">
 <img src="../assets/validation/heuristica-9.png" alt="Gráfico Conductividad en el tiempo de la Mobile App sin valores en los ejes" width="540">
-<p><em>Figura 6.80. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
+<p><em>Figura 6.82. Problema 9: gráfico de conductividad del detalle de parcela en la Mobile App.</em></p>
 </div>
 
 **Recomendación:**
