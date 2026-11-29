@@ -788,21 +788,22 @@ El diseño se elaboró en Figma en tres páginas: **Design System** (estilos de 
 
 ### 5.3.1. Landing Page Wireframe
 
-Los wireframes fijan la estructura, la jerarquía y el orden de lectura sin distraer con color ni fotografía: todo está en escala de grises, las imágenes se representan con cajas punteadas y se retiraron sombras y degradados. La página se organiza en once bloques, siempre en el mismo orden en ambos anchos:
+Los wireframes fijan la estructura, la jerarquía y el orden de lectura sin distraer con color ni fotografía: todo está en escala de grises, las imágenes se representan con cajas punteadas y se retiraron sombras y degradados. La página se organiza en doce bloques, siempre en el mismo orden en ambos anchos. Los wireframes y los mock-ups se actualizaron el 29/11/2026 con el contenido vigente del Landing Page (rama `develop`), que alinea los textos con este informe y agrega el bloque de videos:
 
 | # | Bloque | Pregunta del visitante que responde | Patrón de contenido |
 |---|---|---|---|
 | 0 | Encabezado | ¿Dónde estoy y a dónde puedo ir? | Logo, menú de anclas, selector EN / ES y botón *Probar Gratis* |
 | 1 | Hero | ¿Qué es OsoSense? | Carrusel de fotos con eyebrow, titular H1, bajada y botón principal |
 | 2 | El impacto de la salinidad | ¿Por qué me debería importar? | Tres datos con ícono y una tarjeta de historia con foto |
-| 3 | Protege tu inversión agrícola | ¿Qué gano? | Tres beneficios en un bloque dividido: alertas, ahorro y respaldo sin conexión |
+| 3 | Protege tu inversión agrícola | ¿Qué gano? | Tres beneficios en un bloque dividido: alertas en tiempo real, menos gasto en laboratorio y respaldo sin internet |
 | 4 | Nuestras capacidades | ¿Qué hace la solución? | Foto del sensor con el indicador de CEe y cuatro capacidades en grilla 2 × 2 |
 | 5 | Proceso de implementación | ¿Cómo empiezo? | Cuatro pasos numerados alrededor de una foto de campo |
-| 6 | Planes a tu medida | ¿Cuánto cuesta? | Tres tarjetas de plan con el plan recomendado destacado |
+| 6 | Planes a tu medida | ¿Cuánto cuesta? | Tres tarjetas de plan (Piloto, Productor y Asesor Pro) con el plan recomendado destacado |
 | 7 | Preguntas frecuentes | ¿Y si…? | Acordeón de cuatro preguntas |
 | 8 | Equipo | ¿Quién está detrás? | Tarjetas con los siete integrantes |
-| 9 | Llamado a la acción | ¿Qué hago ahora? | Banner con titular y botón *Comenzar ahora* |
-| 10 | Pie de página | ¿Dónde encuentro lo demás? | Marca, descripción y tres columnas de enlaces |
+| 9 | Videos | ¿Cómo se ve funcionando? | Dos videos incrustados: About-the-Product y About-the-Team |
+| 10 | Llamado a la acción | ¿Qué hago ahora? | Banner con titular y botón *Comenzar ahora* |
+| 11 | Pie de página | ¿Dónde encuentro lo demás? | Marca, descripción y tres columnas de enlaces |
 
 <div align="center">
 <img src="../assets/landing-page-wireframes/landing-wireframe-desktop-1.png" alt="Wireframe desktop del Landing Page: encabezado, hero e impacto de la salinidad" width="800">
@@ -820,8 +821,8 @@ Los wireframes fijan la estructura, la jerarquía y el orden de lectura sin dist
 </div>
 
 <div align="center">
-<img src="../assets/landing-page-wireframes/landing-wireframe-desktop-4.png" alt="Wireframe desktop del Landing Page: equipo, llamado a la acción y pie de página" width="800">
-<p><em>Figura 5.61. Wireframe Desktop Web Browser (4/4): equipo, llamado a la acción y pie de página.</em></p>
+<img src="../assets/landing-page-wireframes/landing-wireframe-desktop-4.png" alt="Wireframe desktop del Landing Page: equipo, videos, llamado a la acción y pie de página" width="800">
+<p><em>Figura 5.61. Wireframe Desktop Web Browser (4/4): equipo, videos, llamado a la acción y pie de página.</em></p>
 </div>
 
 **Principios y elementos de diseño aplicados**
@@ -900,16 +901,16 @@ Los mock-ups llevan los wireframes a alta fidelidad con el **Design System** del
 </div>
 
 <div align="center">
-<img src="../assets/landing-page-mockups/landing-mockup-desktop-4.png" alt="Mock-up desktop del Landing Page: equipo, llamado a la acción y pie de página" width="800">
-<p><em>Figura 5.67. Mock-up Desktop Web Browser (4/4): equipo, banner de llamado a la acción y pie de página.</em></p>
+<img src="../assets/landing-page-mockups/landing-mockup-desktop-4.png" alt="Mock-up desktop del Landing Page: equipo, videos, llamado a la acción y pie de página" width="800">
+<p><em>Figura 5.67. Mock-up Desktop Web Browser (4/4): equipo, videos About-the-Product y About-the-Team, banner de llamado a la acción y pie de página.</em></p>
 </div>
 
 **Cómo se aplican los principios en el mock-up**
 
 - **El color guía la acción.** El verde esmeralda se reserva para lo que se puede pulsar o lo que conviene notar (botones, íconos, números de paso, plan recomendado); el resto de la página es blanco y gris, por lo que la mirada va directo a las acciones.
 - **La fotografía cuenta la historia.** El hero muestra el valle costero con el sensor instalado; el bloque de impacto contrapone suelo salinizado y cultivo sano; el proceso muestra a agrónomos en campo. Son escenas que el productor reconoce como propias.
-- **El dato técnico se vuelve legible.** El indicador *CEe 4.0 dS/m — Nivel de Salinidad* sobre la foto del sensor anticipa lo que el usuario verá en la aplicación, con el número grande y la explicación corta.
-- **La marca da confianza.** El logo de Oso Terra aparece en el encabezado fijo y en el pie de página, y la sección de equipo presenta a los siete integrantes.
+- **El dato técnico se vuelve legible.** El indicador *CEe 1.8 dS/m — Nivel de Salinidad* sobre la foto del sensor anticipa lo que el usuario verá en la aplicación, con el número grande y la explicación corta.
+- **La marca da confianza.** El logo de Oso Terra aparece en el encabezado fijo y en el pie de página, y la sección de equipo presenta a los siete integrantes; el bloque de videos los muestra en acción con el producto.
 
 **Diseño inclusivo en el mock-up**
 
