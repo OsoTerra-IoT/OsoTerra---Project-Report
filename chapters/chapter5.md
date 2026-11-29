@@ -638,7 +638,7 @@ La figura relaciona cada etiqueta con su destino y con lo que el visitante esper
 | FAQ | Menú | `#faq` | Respuestas a dudas de señal, instalación, batería y uso. |
 | Equipo | Menú | `#equipo` | Quiénes son OsoTerra. |
 | Contacto | Menú | `#contacto` | Cómo empezar, sin llenar el encabezado de teléfonos y correos. |
-| Probar Gratis | Acción | `#planes` | El plan Piloto de 14 días sin costo. |
+| Probar Gratis | Acción | `#planes` | El plan Piloto, gratis para una parcela. |
 | Conocer solución | Acción | `#capacidades` | La solución explicada en cuatro capacidades. |
 | Elegir Piloto · Elegir Productor · Elegir Asesor | Acción | Registro en la Web App desplegada (productor o asesor) | Crear la cuenta con ese plan. |
 | Conocer Más | Acción | `#capacidades` | Cómo la tecnología resuelve el problema recién mostrado. |
