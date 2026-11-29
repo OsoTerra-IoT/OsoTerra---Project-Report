@@ -166,6 +166,7 @@
 | 0.0.160 | 29/11/2026 | Andreow Jomark Santiago Peña | Capítulo V, sección 5.3: wireframes y mock-ups del Landing Page con el contenido vigente de `develop` (textos alineados con el informe, planes Piloto, Productor y Asesor Pro, lectura de 1.8 dS/m y bloque de videos). Anexo B: Participant Performance Report del AV2 y del TB2. Anexo C: video de la exposición del AV2. |
 | 0.0.161 | 29/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI, sección 6.2.3.3: tablero de Trello al cierre del Sprint 3 (Figura 6.55) y renumeración de las figuras siguientes; tareas T77 a T83 de las seis historias que quedaban en el Product Backlog (US14, US29, US32, US42, US44 y TS05); suma de 95 Story Points en 6.2.3.1 y 6.2.3.3. |
 | 0.0.162 | 29/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI: T77 a T83 en Done; descripción de US14, US29, US32, US42, US44 y TS05 en 6.2.3.6 y endpoints de invitaciones familiares, parcelas compartidas e idioma en 6.2.3.7. |
+| 0.0.163 | 29/11/2026 | Andreow Jomark Santiago Peña | Conclusiones: logros del proyecto (55 historias en Done, seis productos en 0.4.0 y prototipo físico), lecciones del equipo, HS-10 con la precipitación de US42 y roadmap actualizado con el Product Backlog completo. Carátula con los integrantes en orden alfabético. |
 
 <div style="page-break-before: always; break-before: page;"></div>
 
@@ -410,10 +411,12 @@ Para el TB2 el informe cerró el AV2 y agregó el Sprint 3. Entre el 19 de octub
 | `feature/versions-0.0.160` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 | `feature/sprint-3-backlog-closure` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 | `feature/sprint-3-closure-evidence` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
+| `fix/cover-alphabetical` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
+| `feature/conclusions-closure` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 
 ## Analíticos de colaboración — TB2
 
-Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra 85 commits sin contar merges. La tabla incluye también los commits de cada integrante en los repositorios de producto durante el Sprint 3 (sección 6.2.3.9).
+Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra 87 commits sin contar merges. La tabla incluye también los commits de cada integrante en los repositorios de producto durante el Sprint 3 (sección 6.2.3.9).
 
 | Integrante | Usuario de GitHub | Informe (TB2) | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
 |---|---|---|---|---|---|---|---|---|
@@ -422,7 +425,7 @@ Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra
 | Goñe Araccata, Esther Abigail | abigoe02 | 9 | 6 | — | — | — | — | — |
 | Ortiz Alarcon, Victor Nicolas | Nico1234556 | 3 | — | — | 15 | — | — | — |
 | Salazar Caballero, Alvaro Fabrizzio | DymianUPC | — | — | — | — | — | — | — |
-| Santiago Peña, Andreow Jomark | andrew65411 | 58 | 5 | 55 | 9 | 37 | 1 | 5 |
+| Santiago Peña, Andreow Jomark | andrew65411 | 60 | 5 | 55 | 9 | 37 | 1 | 5 |
 | Tumi Oliden, Manuel Ignacio | ManuelTumi2224 | — | — | — | — | — | — | — |
 
-**Interpretación del equipo.** En el TB2 cinco de los siete integrantes registran commits en el informe: Abigail, Alexis, Iker y Victor redactaron las entrevistas de validación, los videos, las Conclusiones del AV2, la distribución del APK, el Student Outcome, el despliegue en Render y las capturas de la Mobile App y del Landing Page, y Andreow el Sprint 3 y el cierre. En los productos, Alexis desplegó el RESTful API en Render y corrigió la Web App y la Mobile App, y Abigail alineó el Landing Page con el informe. El volumen sigue concentrado en un integrante, y Alvaro y Manuel no registran commits en este periodo. Lo descrito coincide con las versiones 0.0.138 a 0.0.162 del Registro de Versiones.
+**Interpretación del equipo.** En el TB2 cinco de los siete integrantes registran commits en el informe: Abigail, Alexis, Iker y Victor redactaron las entrevistas de validación, los videos, las Conclusiones del AV2, la distribución del APK, el Student Outcome, el despliegue en Render y las capturas de la Mobile App y del Landing Page, y Andreow el Sprint 3 y el cierre. En los productos, Alexis desplegó el RESTful API en Render y corrigió la Web App y la Mobile App, y Abigail alineó el Landing Page con el informe. El volumen sigue concentrado en un integrante, y Alvaro y Manuel no registran commits en este periodo. Lo descrito coincide con las versiones 0.0.138 a 0.0.163 del Registro de Versiones.
