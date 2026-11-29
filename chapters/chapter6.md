@@ -1982,10 +1982,4 @@ En este video se presenta OsoSense y sus productos.
 
 Enlace: <https://youtu.be/ot4PL7q7SNo>
 
-## 6.5. Video About-the-Team
-
-En este video se presenta al equipo OsoTerra.
-
-[![Video About-the-Team de OsoTerra](https://img.youtube.com/vi/wvEvLPGDAgk/hqdefault.jpg)](https://youtu.be/wvEvLPGDAgk)
-
-Enlace: <https://youtu.be/wvEvLPGDAgk>
+Duración: 0:51

@@ -44,6 +44,16 @@ En resumen, las hipótesis de funcionalidad (HS-02, HS-05 y HS-08) se cumplen en
 5. **Modelo de negocio (mediano plazo).** Activar el cobro de los planes con Stripe, medir la conversión del Landing Page y probar el canal de asesores y cooperativas como vía de adopción (Business Assumptions 4 y 5).
 6. **Operación (continuo).** Mantener el RESTful API desplegado desde `develop` con monitoreo de disponibilidad, firmar el APK con una clave de release para su publicación en Google Play y exigir que todo cambio pase por un pull request revisado por otro integrante.
 
+## Video About-the-Team
+
+En este video se presenta al equipo OsoTerra.
+
+[![Video About-the-Team de OsoTerra](https://img.youtube.com/vi/wvEvLPGDAgk/hqdefault.jpg)](https://youtu.be/wvEvLPGDAgk)
+
+Enlace: <https://youtu.be/wvEvLPGDAgk>
+
+Duración: 8:18
+
 <div style="page-break-before: always; break-before: page;"></div>
 
 # Bibliografía
