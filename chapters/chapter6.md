@@ -2102,8 +2102,8 @@ En las preguntas de cierre, los participantes de las entrevistas 1, 3 y 5 le die
 
 En este video se presenta OsoSense y sus productos.
 
-[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/ot4PL7q7SNo/hqdefault.jpg)](https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC)
+[![Video About-the-Product de OsoSense](https://img.youtube.com/vi/w_x2wuk9YDg/hqdefault.jpg)](https://youtu.be/w_x2wuk9YDg?si=iqBps8AFJMKfx_5J)
 
-Enlace: <https://youtu.be/ot4PL7q7SNo?si=VKoucsSrjV50-cEC>
+Enlace: <https://youtu.be/w_x2wuk9YDg?si=iqBps8AFJMKfx_5J>
 
 Duración: 0:51
