@@ -167,6 +167,7 @@
 | 0.0.161 | 29/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI, sección 6.2.3.3: tablero de Trello al cierre del Sprint 3 (Figura 6.55) y renumeración de las figuras siguientes; tareas T77 a T83 de las seis historias que quedaban en el Product Backlog (US14, US29, US32, US42, US44 y TS05); suma de 95 Story Points en 6.2.3.1 y 6.2.3.3. |
 | 0.0.162 | 29/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI: T77 a T83 en Done; descripción de US14, US29, US32, US42, US44 y TS05 en 6.2.3.6 y endpoints de invitaciones familiares, parcelas compartidas e idioma en 6.2.3.7. |
 | 0.0.163 | 29/11/2026 | Andreow Jomark Santiago Peña | Conclusiones: logros del proyecto (55 historias en Done, seis productos en 0.4.0 y prototipo físico), lecciones del equipo, HS-10 con la precipitación de US42 y roadmap actualizado con el Product Backlog completo. Carátula con los integrantes en orden alfabético. |
+| 0.0.164 | 29/11/2026 | Andreow Jomark Santiago Peña | Analíticos de colaboración del TB2: capturas de GitHub Insights &gt; Contributors del informe y de los seis repositorios de producto (Figuras 9 a 15). |
 
 <div style="page-break-before: always; break-before: page;"></div>
 
@@ -413,10 +414,12 @@ Para el TB2 el informe cerró el AV2 y agregó el Sprint 3. Entre el 19 de octub
 | `feature/sprint-3-closure-evidence` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 | `fix/cover-alphabetical` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 | `feature/conclusions-closure` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
+| `feature/chapter-6` | `develop` | Santiago Peña, Andreow Jomark | 29/11/2026 |
+| `feature/tb2-github-insights` | `feature/chapter-6` | Santiago Peña, Andreow Jomark | 29/11/2026 |
 
 ## Analíticos de colaboración — TB2
 
-Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra 87 commits sin contar merges. La tabla incluye también los commits de cada integrante en los repositorios de producto durante el Sprint 3 (sección 6.2.3.9).
+Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra 88 commits sin contar merges. La tabla incluye también los commits de cada integrante en los repositorios de producto durante el Sprint 3 (sección 6.2.3.9).
 
 | Integrante | Usuario de GitHub | Informe (TB2) | Landing Page | Web App | RESTful API | Mobile App | Edge Service | Embedded App |
 |---|---|---|---|---|---|---|---|---|
@@ -425,7 +428,44 @@ Del 19 de octubre al 29 de noviembre de 2026 el repositorio del informe registra
 | Goñe Araccata, Esther Abigail | abigoe02 | 9 | 6 | — | — | — | — | — |
 | Ortiz Alarcon, Victor Nicolas | Nico1234556 | 3 | — | — | 15 | — | — | — |
 | Salazar Caballero, Alvaro Fabrizzio | DymianUPC | — | — | — | — | — | — | — |
-| Santiago Peña, Andreow Jomark | andrew65411 | 60 | 5 | 55 | 9 | 37 | 1 | 5 |
+| Santiago Peña, Andreow Jomark | andrew65411 | 61 | 5 | 55 | 9 | 37 | 1 | 5 |
 | Tumi Oliden, Manuel Ignacio | ManuelTumi2224 | — | — | — | — | — | — | — |
 
-**Interpretación del equipo.** En el TB2 cinco de los siete integrantes registran commits en el informe: Abigail, Alexis, Iker y Victor redactaron las entrevistas de validación, los videos, las Conclusiones del AV2, la distribución del APK, el Student Outcome, el despliegue en Render y las capturas de la Mobile App y del Landing Page, y Andreow el Sprint 3 y el cierre. En los productos, Alexis desplegó el RESTful API en Render y corrigió la Web App y la Mobile App, y Abigail alineó el Landing Page con el informe. El volumen sigue concentrado en un integrante, y Alvaro y Manuel no registran commits en este periodo. Lo descrito coincide con las versiones 0.0.138 a 0.0.163 del Registro de Versiones.
+Las capturas de GitHub Insights &gt; Contributors muestran los commits por integrante a `develop` en el periodo del TB2 (del 19/10/2026 al 29/11/2026), sin contar los *merges*, en el repositorio del informe y en los seis repositorios de producto.
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-report.png" alt="GitHub Insights Contributors del repositorio del informe en el TB2" width="700">
+<p><em>Figura 9. Commits por integrante a develop en el TB2, repositorio del informe (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-landing.png" alt="GitHub Insights Contributors del Landing Page en el TB2" width="700">
+<p><em>Figura 10. Commits por integrante a develop en el TB2, Landing Page (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-webapp.png" alt="GitHub Insights Contributors del Web App en el TB2" width="700">
+<p><em>Figura 11. Commits por integrante a develop en el TB2, Web App (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-backend.png" alt="GitHub Insights Contributors del RESTful API en el TB2" width="700">
+<p><em>Figura 12. Commits por integrante a develop en el TB2, RESTful API (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-mobile.png" alt="GitHub Insights Contributors del Mobile App en el TB2" width="700">
+<p><em>Figura 13. Commits por integrante a develop en el TB2, Mobile App (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-edge.png" alt="GitHub Insights Contributors del Edge Service en el TB2" width="700">
+<p><em>Figura 14. Commits por integrante a develop en el TB2, Edge Service (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+<div align="center">
+<img src="assets/collaboration-tb2/insights-contributors-embedded.png" alt="GitHub Insights Contributors del Embedded Application en el TB2" width="700">
+<p><em>Figura 15. Commits por integrante a develop en el TB2, Embedded Application (GitHub Insights &gt; Contributors, del 19/10/2026 al 29/11/2026).</em></p>
+</div>
+
+**Interpretación del equipo.** En el TB2 cinco de los siete integrantes registran commits en el informe: Abigail, Alexis, Iker y Victor redactaron las entrevistas de validación, los videos, las Conclusiones del AV2, la distribución del APK, el Student Outcome, el despliegue en Render y las capturas de la Mobile App y del Landing Page, y Andreow el Sprint 3 y el cierre. En los productos, Alexis desplegó el RESTful API en Render y corrigió la Web App y la Mobile App, y Abigail alineó el Landing Page con el informe. El volumen sigue concentrado en un integrante, y Alvaro y Manuel no registran commits en este periodo. Lo descrito coincide con las versiones 0.0.138 a 0.0.164 del Registro de Versiones.
