@@ -154,6 +154,7 @@
 | 0.0.148 | 23/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI, sección 6.2.3.3: T76 en proceso con la release 0.4.0 integrada en `develop` de los seis repositorios de producto. |
 | 0.0.149 | 23/11/2026 | Andreow Jomark Santiago Peña | Capítulo VI, secciones 6.2.3.4 a 6.2.3.9: evidencias de desarrollo, pruebas, ejecución, documentación de servicios, despliegue y colaboración del Sprint 3 (Figuras 6.55 a 6.67, con renumeración de las figuras de la sección 6.3); índice de contenidos. |
 | 0.0.150 | 23/11/2026 | Andreow Jomark Santiago Peña | Conclusiones con el contraste de Problem Statement, assumptions e Hypothesis Statements frente a la validación y el roadmap; Bibliografía con los marcos de trabajo citados; Student Outcome y Project Report Collaboration Insights del TB2. |
+| 0.0.151 | 29/11/2026 | Iker Gabriel Barturen Panez | Student Outcome: acciones del TB2 de Barturen Panez, Salazar Caballero, Goñe Araccata y Tumi Oliden en los dos criterios. Video About-the-Team trasladado de la sección 6.5 a Conclusiones, como lo ordena el enunciado, con su duración; duración del Video About-the-Product en la sección 6.4; índice de contenidos actualizado. |
 
 <div style="page-break-before: always; break-before: page;"></div>
 

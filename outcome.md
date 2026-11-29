@@ -32,7 +32,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Lideró el aspecto Web Services · Bounded Contexts del Sprint 2: reorganizó el shared kernel en capas (domain, application, interfaces) y migró a esa estructura los seis bounded contexts del RESTful API.<br>
         • Definió la documentación OpenAPI agrupada por bounded context con el esquema JWT, que el equipo usó como contrato para integrar la Web App y la Mobile App.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Lideró el aspecto Web Services · Bounded Contexts del Sprint 3: revisó en Swagger UI los endpoints de planes, límite de parcelas y reportes antes de que la Web App y la Mobile App los integraran.<br>
+        • Condujo la entrevista de validación 4 con una ingeniera agrónoma del segmento de asesores técnicos, centrada en el Landing Page.<br><br>
         <strong>Santiago Peña, Andreow Jomark</strong><br>
         <strong>AV1</strong><br>
         • Condujo las sesiones de Big Picture EventStorming y Design-Level EventStorming, definiendo la agenda y moderando la identificación de eventos de dominio y bounded contexts.<br>
@@ -65,7 +67,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Coordinó con la líder del Landing Page la revisión de los enlaces de planes y registro hacia la Web App publicada en Vercel.<br>
         • Organizó la grabación de las sesiones de validación y la estructura del video consolidado en Microsoft Stream.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Coordinó con el equipo la grabación y la edición de los videos About-the-Product y About-the-Team.<br><br>
         <strong>Goñe Araccata, Esther Abigail</strong><br>
         <strong>AV1</strong><br>
         • Lideró la elaboración de los User Personas y los User Journey Maps del Capítulo II, y del Impact Mapping del Capítulo III.<br>
@@ -74,7 +77,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Lideró el aspecto Landing Page del Sprint 2: definió qué enlaces del sitio debían apuntar a la Web App en Vercel y validó el resultado en el sitio publicado.<br>
         • Preparó el guion del Video About-the-Product con el recorrido del Landing Page, la Web App y la Mobile App.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Lideró el aspecto Landing Page del Sprint 3: revisó en el sitio publicado, en español y en inglés, las fuentes de las cifras de salinización y la lectura de ejemplo de 1,8 dS/m (T72).<br>
+        • Condujo la entrevista de validación 1 con una asesora técnica del segmento de ingenieros agrónomos y asesores técnicos.<br><br>
         <strong>Encalada Salazar, Alexis</strong><br>
         <strong>AV1</strong><br>
         • Lideró el diseño de la guía de entrevistas de needfinding aplicada a ambos segmentos objetivo.<br>
@@ -94,7 +99,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Lideró el aspecto Mobile App del Sprint 2: priorizó las pantallas que pasaron a datos reales del RESTful API (inicio, alertas, acción correctiva y preferencias de notificación).<br>
         • Coordinó la preparación del APK de la Mobile App para su distribución con Firebase App Distribution.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. -->
+        <strong>TB2</strong><br>
+        • Lideró el aspecto Mobile App del Sprint 3: probó en el emulador Android la contratación de planes, la acción recomendada ante una alerta, compartir la alerta y «Usar mi ubicación».<br>
+        • Condujo la entrevista de validación 2 con una participante del segmento de pequeños y medianos productores.
       </td>
       <td>En esta primera entrega el liderazgo se ejerció de forma distribuida: cada integrante condujo el aspecto del informe en el que tenía mayor conocimiento previo (repositorio y DDD, EventStorming y Capítulo III, perfiles y Hypothesis Statements, 5W+2H, User Personas y Journey Maps, entrevistas, diagramas de arquitectura), en lugar de concentrar la dirección en una sola persona. Esta distribución permitió avanzar en paralelo los cuatro capítulos exigidos para AV1, aunque también generó una dependencia puntual: la revisión final de cada capítulo recayó en quien lo lideró, sin una segunda validación cruzada sistemática.<br><br><strong>TB1.</strong> Para el Sprint 1 el liderazgo se formalizó en la matriz de líderes y colaboradores (sección 6.2.1.2), con un líder por producto: Landing Page, Web App por rol, RESTful API, Mobile App, y UX/UI y despliegue. Con esta organización, el Landing Page y la Web App quedaron publicados para la entrega. La dirección, sin embargo, siguió concentrada: cada repositorio lo construyó casi por completo su líder, y varios colaboradores de la matriz no registran commits en los productos en los que figuran. Para el Sprint 2, cada líder asignará tareas concretas a sus colaboradores y revisará sus pull requests.<br><br><strong>AV2.</strong> En el Sprint 2 los aspectos pasaron de las vistas por rol a las capas que integran la solución (RESTful API, integración, Mobile App, despliegue, Edge y Embedded, Landing Page), con un líder por aspecto en la matriz de la sección 6.2.2.2. Con esta organización, el RESTful API quedó desplegado en Railway y la Web App y la Mobile App trabajan con datos reales. El liderazgo técnico, sin embargo, se concentró todavía más que en el TB1: solo dos integrantes registran commits en los repositorios del período, mientras que los demás condujeron revisiones, pruebas y la preparación de las entrevistas de validación. Para el TB2 cada líder de aspecto será responsable de al menos una rama propia en su producto, con un pull request revisado por un colaborador.<br><br><strong>TB2.</strong> En el Sprint 3 se mantuvo la matriz de aspectos del Sprint 2 y cada integrante figuró al menos como colaborador de uno. Por primera vez otros integrantes condujeron cambios propios en los repositorios de producto: Victor en el RESTful API, integrado por pull request, y Alexis en el prototipo y en la compilación del APK. Aun así, la mayor parte del código del sprint y la release 0.4.0 siguieron a cargo de un integrante. La lección para próximos proyectos es repartir desde el Sprint Planning tareas pequeñas de código y exigir que cada una pase por la revisión de otro integrante.</td>
     </tr>
@@ -111,7 +118,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Agregó el resolvedor compartido del usuario autenticado (<code>CurrentUserId</code>) para los seis bounded contexts, los endpoints REST de Salinity Alerting y las pruebas de dominio de Farm Management.<br>
         • Corrigió los conflictos de nombres entre los manejadores de excepciones de cada bounded context y el arranque con el archivo <code>.env</code>, lo que permitió levantar el API completo en local y en Railway.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Registró en la sección 6.3.2 la entrevista de validación 4, con las apreciaciones de la participante sobre el Landing Page.<br>
+        • Preparó el keynote de exposición del AV2 con las evidencias del Sprint 2 y de la validación.<br><br>
         <strong>Santiago Peña, Andreow Jomark</strong><br>
         <strong>AV1</strong><br>
         • Desarrolló el Candidate Context Discovery, el Domain Message Flows Modeling y los Bounded Context Canvases de los seis bounded contexts, y registró el Product Backlog priorizado en Trello.<br>
@@ -143,7 +152,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Revisó con datos reales las vistas del productor en la Web App (inicio, detalle de parcela y alertas) y propuso ajustes de textos para las entrevistas de validación.<br>
         • Revisó en la versión móvil del Landing Page que los botones de planes llevaran al registro de la Web App.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Probó en la Web App que el productor viera qué hacer ante una alerta y pudiera compartirla por WhatsApp, y propuso ajustes de textos.<br><br>
         <strong>Goñe Araccata, Esther Abigail</strong><br>
         <strong>AV1</strong><br>
         • Participó en la corrección de contenido del Capítulo I y en el análisis del problema y la organización de los artefactos del proyecto.<br>
@@ -152,7 +162,9 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Revisó las versiones en español e inglés de los textos del Landing Page que se mostrarán en las entrevistas de validación.<br>
         • Revisó que los textos del Landing Page usaran el mismo vocabulario del producto que la Web App (parcela, lectura, acción correctiva).<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. --><br><br>
+        <strong>TB2</strong><br>
+        • Registró en la sección 6.3.2 las entrevistas de validación 1, 2 y 3, con sus capturas y duraciones.<br>
+        • Revisó que los videos About-the-Product y About-the-Team se mostraran en el Landing Page.<br><br>
         <strong>Encalada Salazar, Alexis</strong><br>
         <strong>AV1</strong><br>
         • Apoyó en el desarrollo conceptual del producto y en el análisis de necesidades de usuarios a partir de las entrevistas registradas.<br>
@@ -171,7 +183,8 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <strong>AV2</strong><br>
         • Probó la Mobile App contra el API de Railway en el emulador Android y revisó las capturas de la Mobile App de la sección 6.2.2.<br>
         • Reportó al equipo los ajustes de textos y espacios que encontró en las pantallas de alertas de la Mobile App.<br>
-        <!-- TODO(equipo): acciones del TB2 de este integrante. -->
+        <strong>TB2</strong><br>
+        • Instaló el APK de la Mobile App en un teléfono Android y reportó los ajustes de pantallas que encontró.
       </td>
       <td>El trabajo se organizó en ramas <code>feature/*</code> dedicadas a una sección del informe, integradas a <code>develop</code> mediante pull request, lo que permitió que los siete integrantes contribuyeran de forma verificable en el historial de commits del repositorio. La meta de la entrega —completar los capítulos I a IV según la estructura del enunciado— se cumplió; la actividad que más restringió el ritmo de trabajo fue el registro de entrevistas de needfinding, por depender de la disponibilidad de los segmentos objetivo entrevistados.<br><br><strong>TB1.</strong> El equipo fijó el objetivo del Sprint 1 con el template de Sprint Goal de Scrum.org, aceptó una velocidad de 60 Story Points y descompuso las User Stories en tareas con responsable y estimación en el Sprint Backlog. La meta exigida para el TB1 se cumplió: el Landing Page y la Web App están desplegados en GitHub Pages, y el RESTful API expone y documenta en Swagger UI los endpoints de los seis bounded contexts, con pruebas del bounded context de Identity and Access Management. Quedan pendientes la conexión de la Web App con el RESTful API y el despliegue del API, que pasan al Sprint 2. La participación fue desigual: el informe del TB1 lo consolidó principalmente un integrante, y no todos los miembros registran commits en el Landing Page y la Web App. Para el AV2 el equipo acuerda que cada integrante trabaje en ramas propias, tanto en el informe como en los productos, y que cada pull request lo revise otro miembro antes de integrarse en <code>develop</code>.<br><br><strong>AV2.</strong> El equipo fijó el objetivo del Sprint 2 con el template de Sprint Goal de Scrum.org (pasar de datos de demostración a datos reales con el API desplegado), mantuvo la velocidad de 60 Story Points y registró el avance en el Sprint Backlog con responsable y estado por tarea. La meta se cumplió en los productos: el API está en Railway, la Web App y la Mobile App consumen sus datos y existen las primeras versiones del Edge Service y de la Embedded Application. Además, se realizaron seis entrevistas de validación (sección 6.3.2), se publicaron los videos About-the-Product y About-the-Team y la Mobile App se distribuye con Firebase App Distribution. La participación siguió desigual en el código, aunque todos los integrantes asumieron tareas de revisión, pruebas o coordinación. El equipo acordó para el TB2 repartir las tareas del Sprint 3 con al menos un commit propio por integrante y realizar las entrevistas en parejas de moderador y observador.<br><br><strong>TB2.</strong> El Sprint 3 se planificó con el Product Backlog y con los hallazgos de las entrevistas de validación, y se cumplió su Sprint Goal en la Web App: suscripción, calibración con laboratorio, acción recomendada, compartir alertas y reportes guardados. Las tareas propuestas a cada integrante no se repartieron como se planificó y varias terminaron a cargo de una sola persona, lo que se refleja en la tabla de commits de la sección 6.2.3.9. El equipo concluye que asignar tareas no basta: hay que revisar el avance de cada una a mitad del sprint y reasignarla a tiempo.</td>
     </tr>
